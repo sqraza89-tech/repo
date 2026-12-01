@@ -51,3 +51,10 @@ Add one plain sentence under each H2 that names xLoop and answers it directly.
 - **Legacy link:** `/services/legacy-system-modernization` is live
 - **Offices row** (Karachi · San Mateo · Dubai · Doha): matches the Privacy Policy
 - **Technology partners:** add "· Creatio" to the text lines (Huzaifa approved, 1 Dec)
+
+## 6. Cloud Platforms We Work With: logos instead of the table (1 Dec 2026)
+
+Same treatment as the Data Analytics page. The sentence replaces the earlier opening line for this H2 in section 3.
+- **Sentence under the H2 (visible HTML text):** "xLoop works across AWS, Microsoft Azure, Google Cloud and private cloud, with Docker and Kubernetes for containers, Terraform and Ansible for infrastructure as code, and Prometheus, Grafana and the Elastic Stack for monitoring. xLoop is a technology partner of AWS, Microsoft, Snowflake, Databricks, Salesforce and Creatio."
+- **Logo grid, each brand once:** AWS (Partner) · Microsoft Azure (Partner) · Google Cloud · Docker · Kubernetes · Terraform · Ansible · Prometheus · Grafana · Elastic · Snowflake (Partner) · Databricks (Partner) · Salesforce (Partner) · Creatio (Partner). Private cloud stays in the sentence only (no logo)
+- Alt text "[Brand] logo" on each; no visible captions needed; no hidden text

@@ -218,6 +218,14 @@ Plan: [[2026-11-06-xloop-mari-testimonial-linkedin-ads-plan]] · approved doc `N
   - Format: 4:5, 15 to 20 s, the graduate's strongest line first
   - All 3 go to Ali in one approval round. Editor deadline Tue 24 Nov; skip if not approved by Mon 30 Nov
 
+**1 Dec check (LinkedIn screenshots, Nov 1 to 30 content view):**
+
+- Mari awareness ad set: 23K reach, USD 6.09 per 1k reached (up from 3.91 in week 1, so the audience is saturating), ~USD 140 spent. Panel shows avg daily delivery USD 4.74, which doesn't match ~USD 10/day; check the daily chart
+- By ad: female graduate cutdown 4.5K reach, eng 2.04%, CTR 1.73% (best) · male graduate cutdown 4K, 0.82%, 0.69% · full video 21K, 0.33%, 0.26% (weakest)
+- Decision: pause the full video on LinkedIn (week 2 "pause weakest"); the cutdowns carry the campaign. Retargeting ad set uses the female graduate cutdown with Ad 6 copy, USD 10/day, 1 to 14 Dec
+- **Creatio ads are live** on LinkedIn: "Creatio Banking & Insurance - Image ads - Pakistan", 7.7K reach, USD 5.15 per 1k. "AI Agents for Banks" CTR 1.04% vs "One Customer View" 0.44%
+- Total LinkedIn spend across both: USD 182
+
 **23 Nov (week 1, 17 to 23 Nov), LinkedIn:**
 
 - 10,463 video views total

@@ -188,7 +188,7 @@ If any of these is missing, fix it first. That's usually a smaller job than it s
 **Design update (1 Dec 2026, replaces the table):** one sentence, then one logo grid.
 - Sentence (HTML text, not an image): "xLoop builds data platforms on Snowflake, AWS and Microsoft Power BI, using SQL, Python and PySpark, and is a technology partner of AWS, Microsoft, Snowflake, Databricks and Salesforce."
 - Logo grid, each brand once: Snowflake (Partner) · AWS (Partner) · Microsoft Power BI (Partner) · Databricks (Partner) · Salesforce (Partner) · Python · Apache Spark (PySpark). SQL stays in the sentence only (no logo)
-- Each logo: `<img>` with alt "[Brand] logo" and the brand name as visible text under it; small "Partner" tag on partner logos
+- Each logo: `<img>` with alt "[Brand] logo"; small "Partner" tag on partner logos. Visible name captions under logos are optional (Sana, 1 Dec): alt text is enough because the sentence above names every platform. No hidden text (display:none)
 - No Creatio here (1 Dec): it is a CRM and workflow platform, not a data platform; it belongs on the partner strip and CRM and digital transformation pages (logo approved by Huzaifa, 1 Dec)
 
 *Plain text list, logos optional. Hadoop, Tableau and BigQuery are on the live page with no delivered case. Add them back only if delivery confirms. Never name Microsoft Fabric.*

@@ -50,4 +50,4 @@ Add one plain sentence under each H2 that names xLoop and answers it directly.
 - **Cloud Titans testimonial:** keep it on this page (it's about a migration)
 - **Legacy link:** `/services/legacy-system-modernization` is live
 - **Offices row** (Karachi · San Mateo · Dubai · Doha): matches the Privacy Policy
-- **Technology partners:** add Creatio to the text lines only once Huzaifa confirms its logo guidelines (it's already in the live partner strip)
+- **Technology partners:** add "· Creatio" to the text lines (Huzaifa approved, 1 Dec)

@@ -45,7 +45,7 @@ tags: [xloop, creatio, crm, banking, insurance, service-page, site-revamp, seo, 
 
 ## 2. Answer block · `#what-it-includes`
 
-**H2:** What Does a Creatio Implementation Include?
+**H2:** What's in a Creatio Implementation? *(shortened 1 Dec to fit three lines; was "What Does a Creatio Implementation Include?")*
 
 A Creatio implementation by xLoop covers five things: configuring Creatio for your teams and products, migrating customer data from your current systems, integrating it with core banking and your contact center, setting up AI agents with human approval, and training your people to run it. You start with the CRM and add AI agents where they save the most time.
 

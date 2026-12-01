@@ -43,3 +43,11 @@ F1–F3 ads in [[2026-11-24-xloop-creatio-ads-f1-f3-launch-plan]]. Audience chan
 - [ ] Build the recipient list (Claude, on request)
 - [ ] Generate one letter per bank, like the NEPRA batch (Claude, once the list is approved)
 - [ ] Insurance version for insurer CTOs/CIOs once Creatio confirms its insurance features
+
+## Batch (1 Dec 2026)
+
+- 32 personalized letters (docx + PDF) in `Projects/Creatio Banking Letters/`, built from Sana's edited v2 (placeholders confirmed, no orange text), dated December 1, 2026
+- Source list: "List of Banks (1).xlsx" (SBP appendix). Yellow-highlighted rows skipped. Industrial Development Bank (#6) skipped too: marked "not active anymore", no contact or address
+- Khushhali Microfinance Bank: no named contact in the list, so addressed to "The Chief Information Officer", "Dear Sir/Madam", head office from the bank's site (Plot 87-88, Civic Centre, Gulberg Greens, Islamabad)
+- Salutations use the full name (no Mr./Ms.); LOLC and Apna-style "Head of Information Officer" corrected to "Head of Information Technology"; legal names tidied (Bank Alfalah, BankIslami, Dubai Islamic Bank, "formerly" removed)
+- Generator: scratchpad `gen.js` + `banks.json` (rebuild from the v2 docx if the letter changes)

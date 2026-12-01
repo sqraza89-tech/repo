@@ -21,7 +21,7 @@ tags: [xloop, creatio, crm, banking, insurance, service-page, site-revamp, seo, 
 | Nav label | Creatio Implementation |
 | Breadcrumb | Home › Digital Transformation › Creatio Implementation |
 | Schema | Service (`provider`: xLoop, `areaServed`: Pakistan, `audience`: banking and insurance), each implementation service as its own `Service` entity in `hasOfferCatalog` · FAQPage · BreadcrumbList |
-| Visible "Last updated" date | Yes |
+| Visible "Last updated" date | Yes, but not in the hero (Sana, 1 Dec 2026): small grey line at the end of the page, just above the footer. Same spot on every page. `dateModified` in schema matches |
 | Lead form heading | Book a Free Creatio Consultation |
 
 **Build rules:** server rendered, one H1, real tables, anchor IDs, no counters, no typing animation. xLoop × Creatio logo lockup in the hero only once Creatio approves logo use [CONFIRM].

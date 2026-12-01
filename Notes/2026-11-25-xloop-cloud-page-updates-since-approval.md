@@ -39,7 +39,7 @@ Add one plain sentence under each H2 that names xLoop and answers it directly.
 
 ## 4. Small fixes
 
-- **Visible "Last updated" date:** the setup table asks for it; make sure design shows it
+- **Visible "Last updated" date:** small grey line at the end of the page, just above the footer, not in the hero (sitewide rule, 1 Dec)
 - **Related links** as descriptive links (highlight them yellow): [Digital transformation services](/services/digital-transformation) · [Legacy system modernization](/services/legacy-system-modernization) · [Data analytics and engineering](/services/data-analytics) · [Cybersecurity services](/services/cyber-security-service)
 - **Process step 3** ("Each wave is tested before the next begins"): still marked for the delivery lead to confirm. Irfan confirmed the services on 8 Oct; check this one line with him
 - **Brand voice, hyphens in the parts I wrote:** lift and shift · cross border · AI assisted · on premise · low risk · go live · mid size · re architect (or "rework") · total cost of ownership. Your own section 3 and 4 wording stays as approved

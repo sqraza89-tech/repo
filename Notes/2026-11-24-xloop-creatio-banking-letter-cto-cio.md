@@ -10,6 +10,8 @@ Word file: `Notes/2026-11-24-xloop-creatio-banking-letter-cto-cio-v1.docx` (oran
 Builds on the letter skeleton in [[2026-11-16-xloop-creatio-campaign-v2-ads-podcast-letter]] and the approved
 F1–F3 ads in [[2026-11-24-xloop-creatio-ads-f1-f3-launch-plan]]. Audience changed from CEOs to **CTOs and CIOs**.
 
+**v2 (1 Dec 2026):** `Notes/2026-12-01-xloop-creatio-banking-letter-cto-cio-v2.docx` adds a custom AI agents line under the six agents (Sana): "Need an agent for a process not listed here? xLoop also builds custom AI agents on Creatio, designed around your bank's own workflows and requirements." Still two pages. v2 is the current version.
+
 ## Structure
 
 - Opening: 92% of retail payments digital + 132 million mobile banking and wallet registrations (SBP) → systems can't change as fast

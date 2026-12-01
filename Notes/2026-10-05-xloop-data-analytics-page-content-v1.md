@@ -185,6 +185,11 @@ If any of these is missing, fix it first. That's usually a smaller job than it s
 **Delivered:** Snowflake · AWS · Power BI · SQL · Python · PySpark
 **Technology partners:** AWS · Microsoft · Snowflake · Databricks · Salesforce
 
+**Design update (1 Dec 2026, replaces the table):** one sentence, then one logo grid.
+- Sentence (HTML text, not an image): "xLoop builds data platforms on Snowflake, AWS and Microsoft Power BI, using SQL, Python and PySpark, and is a technology partner of AWS, Microsoft, Snowflake, Databricks and Salesforce."
+- Logo grid, each brand once: Snowflake (Partner) · AWS (Partner) · Microsoft Power BI (Partner) · Databricks (Partner) · Salesforce (Partner) · Python · Apache Spark (PySpark). SQL stays in the sentence only (no logo)
+- Each logo: `<img>` with alt "[Brand] logo" and the brand name as visible text under it; small "Partner" tag on partner logos
+
 *Plain text list, logos optional. Hadoop, Tableau and BigQuery are on the live page with no delivered case. Add them back only if delivery confirms. Never name Microsoft Fabric.*
 
 ---

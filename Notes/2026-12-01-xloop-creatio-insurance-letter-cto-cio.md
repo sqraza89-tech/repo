@@ -27,3 +27,10 @@ Word file: `Notes/2026-12-01-xloop-creatio-insurance-letter-cto-cio-v1.docx` (or
 - [Creatio: insurance industry page](https://www.creatio.com/industries/insurance)
 - [APP: SECP pushes digital transformation in insurance](https://app.com.pk/business/secp-pushes-digital-transformation-to-expand-insurance-coverage-in-pakistan)
 - [ProPakistani: 1m+ claims worth Rs542bn paid in 2025](https://propakistani.pk/2026/09/25/insurance-companies-paid-over-1-million-claims-worth-rs-542-billion-in-2025-secp/)
+
+## Batch (2 Dec 2026)
+
+- 40 personalized insurer letters (Word only) in `Projects/Creatio Insurance Letters/`, from "List of Insurance Companies (1).xlsx" (IAP members list; no rows skipped), dated December 1, 2026
+- **No letterhead artwork:** the letters print on pre-printed xLoop letterhead paper, so the header/footer design is removed; margins unchanged so text lands in the same place. Sana exports PDFs herself
+- Most recipients are CEOs (as listed); Kashan Rafique Ahmed gets two letters (Pak-Qatar Family and General Takaful); "Yaser E." greeted as "Dear Yaser,"
+- Alfalah Insurance address corrected to "5 Saint Mary Park, Main Boulevard, Gulberg III, Lahore" (sheet said "Saint Marry"; company AGM notice uses Saint Mary Park)

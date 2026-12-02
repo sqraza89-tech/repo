@@ -416,18 +416,14 @@ We run the program from first design to the graduate's first job.
 
 Mari Energies funds this program for young people from underserved communities near its operating areas, including interior Sindh and Waziristan. xCelerate designed and delivers it.
 
+*Card balance (Sana, 2 Dec 2026): Mari card trimmed to the same four rows as the PPL card. Quote and links move below both cards, full width.*
+
 | | |
 |---|---|
 | Sponsor | Mari Energies Limited |
-| Participants | Young people from rural and underserved communities, selected on merit |
-| Cost to participants | None. The program is fully funded |
-| Length | 20 weeks |
-| Tracks | Programming fundamentals · full stack development · AI and agentic development · career readiness |
-| Cohort I result | 44 graduates, including five women. All placed into internships and employment |
-| Status | Cohort I graduated in August 2026. Cohort II began in September 2026 |
-
-> "This was not just a training or certificate program. The key objective was to create a pathway from learning to employment and sustainable livelihoods. Our partnership with xLoop has helped connect the training with practical employment opportunities."
-> Naseem Qamar, Director HSE, Mari Energies
+| Participants | Young people from rural and underserved communities, selected on merit, at no cost to them |
+| Program | Five months of AI, agentic development, full stack development and career readiness |
+| Result | 44 graduates, including five women, all placed into internships and jobs. Cohort II began in September 2026 |
 
 **H3:** Digital Literacy Program for Youth in PPL Communities
 
@@ -439,6 +435,11 @@ PPL and Dawood Global Foundation funded this program for young people from under
 | Participants | Young people from underprivileged backgrounds in PPL communities |
 | Program | Full Stack Engineering and Data Science Bootcamp, with hands on work in AI applications, data analysis and problem solving |
 | Result | Graduates received certificates at a ceremony at xLoop's Karachi office. The top performers were recruited. |
+
+*Below both cards, full width:*
+
+> "This was not just a training or certificate program. The key objective was to create a pathway from learning to employment and sustainable livelihoods. Our partnership with xLoop has helped connect the training with practical employment opportunities."
+> Naseem Qamar, Director HSE, Mari Energies
 
 **Links:** [44 Graduates Complete AI and Digital Skills Bootcamp](/insights/media-and-mentions/mari-energies-xloop-ai-digital-skills-bootcamp-graduation) · [Program inauguration](/insights/media-and-mentions/mari-energies-xloop-ai-education)
 

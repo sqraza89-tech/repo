@@ -177,3 +177,5 @@ Related: [[2026-11-25-xloop-linkedin-restart-plan-and-site-status]]
 - **27 Nov: Nasir wants 4 weeks.** 4 weeks (27 Nov–24 Dec) at LinkedIn's USD 10/day minimum = USD 280, so USD 200 won't save. Plan: launch now 27 Nov–16 Dec at USD 200 (20 days); ask Nasir for +USD 80
 - [ ] If Nasir OKs +USD 80: raise budget to USD 280 and end date to 24 Dec at **both** campaign and ad set level (ads keep running)
 - [ ] Optional: upload SBP scheduled-banks list as an AND condition, to match the December letter recipients
+
+**2 Dec check (live):** ad set USD 51.70 spent (~USD 10/day, on pace), 9K reach. 92pct: USD 22.90, CTR 0.29% (most spend, worst). OneView: USD 17.64, CTR 0.46%. AIAgents: USD 11.16, CTR 0.91% (best, least spend). Banks engaging: Meezan, UBL, HBL (+ K-Electric). Recommendation: pause Creatio_92pct so budget shifts to AI Agents + OneView. +USD 80 to 24 Dec still unconfirmed

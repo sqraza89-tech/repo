@@ -267,3 +267,10 @@ Plan: [[2026-11-06-xloop-mari-testimonial-linkedin-ads-plan]] · approved doc `N
 - [ ] Devs: today's 5 items; Monday test and fixes
 - [ ] Sana: ad accounts, campaigns, submit for review by Saturday
 - [ ] Mon 23 Nov: first weekly numbers to Ali
+
+**2 Dec check (live, 3 Nov to 2 Dec):**
+
+- Mari ad set: USD 154 spent (~USD 9.6/day, on pace for USD 280 by 14 Dec), 24.2K reach
+- Full video Ad_1 **still Active**: USD 104.53 of 154, CTR 0.26%. Laiba B1: USD 29, CTR 1.73% (best). Furqan B2: USD 20, CTR 0.67%. B3 never uploaded
+- Retargeting ad set (planned 1 Dec) not built; it would need budget not yet approved
+- Recommendation: pause Ad_1 full video today; skip B3 and retargeting

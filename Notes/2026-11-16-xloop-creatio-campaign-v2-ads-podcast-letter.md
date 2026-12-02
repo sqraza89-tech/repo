@@ -225,3 +225,13 @@ Same model as the NEPRA letters (printed, CEO-level, care of Huzaifa). Huzaifa +
 - **v3 (Tue 24 Nov 2026):** Huzaifa asked for product punch lines; stat-led ads replaced: [[2026-11-24-xloop-creatio-ads-product-punch-lines-v3]]
 - **v4 (Tue 24 Nov 2026):** product name + feature ticks on every ad: [[2026-11-24-xloop-creatio-ads-product-features-v4]]
 - **Letter v1 (Tue 24 Nov 2026):** to bank CTOs/CIOs, on NEPRA letterhead: [[2026-11-24-xloop-creatio-banking-letter-cto-cio]]
+
+**A1 LinkedIn caption, final (Sana, 2 Dec 2026):** replaces the brief's A1 post text (too long, repeated the visual). Conversational, doesn't restate the creative:
+
+> If you run IT at a bank or insurance company, you know buying a CRM is the easy part. Getting it live on your core systems, without disrupting the business, is the real work.
+>
+> That's the part we take on as a Creatio partner in Pakistan, with your people signing off on everything the AI does.
+>
+> Want to see it on your own journeys? Message Huzaifa Valika or call 0322 2009713.
+>
+> #Creatio #Banking #Insurance

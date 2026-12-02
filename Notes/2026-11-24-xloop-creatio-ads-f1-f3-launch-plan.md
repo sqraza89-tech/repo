@@ -179,4 +179,4 @@ Related: [[2026-11-25-xloop-linkedin-restart-plan-and-site-status]]
 - [ ] Optional: upload SBP scheduled-banks list as an AND condition, to match the December letter recipients
 
 **2 Dec check (live):** ad set USD 51.70 spent (~USD 10/day, on pace), 9K reach. 92pct: USD 22.90, CTR 0.29% (most spend, worst). OneView: USD 17.64, CTR 0.46%. AIAgents: USD 11.16, CTR 0.91% (best, least spend). Banks engaging: Meezan, UBL, HBL (+ K-Electric). Recommendation: pause Creatio_92pct so budget shifts to AI Agents + OneView. +USD 80 to 24 Dec still unconfirmed
-- 2 Dec: Sana pausing Creatio_92pct (OneView + AIAgents stay on)
+- 2 Dec: Creatio_92pct PAUSED (confirmed). OneView + AIAgents carry the ad set. Next check ~Fri 4 Dec

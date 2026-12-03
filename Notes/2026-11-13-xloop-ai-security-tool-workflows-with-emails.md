@@ -326,3 +326,5 @@ Each block names the lowest scoring domain. The steps follow the workbook's ques
 **Dev answers (26 Nov, round 2):** A = work email + 500+ + fit market + tier Exposed/Foundational only (booking isn't known at submit); a lead who later books on /contact-us is moved up to A by sales by hand. NEPRA line shows for visitors arriving from /services/nepra or the NEPRA blog (final, 26 Nov).
 
 **Dev answers (27 Nov):** rescaled scoring confirmed for the build (not sum/172); lead A depends on it.
+
+**Dev answer (3 Dec):** excluded emails see "Thank you for taking the assessment. Your results are shown above." instead of "report sent"; no email, no Sheet row (same in both tools).

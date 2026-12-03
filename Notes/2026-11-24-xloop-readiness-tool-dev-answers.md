@@ -133,3 +133,6 @@ trusted_numbers: your trusted reporting · forecasting: your forecasting and dec
 - **Engineering/product lead at 5,000+ = B:** intended. At that size engineering leads rarely hold the budget; SDR checks fit
 - **AI Security button in the Data & AI email:** only when the priority domain is Shadow AI & Data Protection or Governance & Oversight (signed by Farrukh). Button renamed to **"Book an AI Security Review"** (matches the AI Security tool), `?service=AI+Security` preselects Security on /contact-us. All other blocks: "Book a Data & AI Readiness Review", signed by Irfan
 - **Leads sheet:** OK to add a Data & AI tab and a new type in the same Apps Script, without touching existing tabs; test with a dummy lead before going live
+
+## 3 Dec dev answer
+- **Excluded emails (competitor/vendor domains), both tools:** no email, no Sheet row (as built). Do not show "report sent". Show instead: "Thank you for taking the assessment. Your results are shown above." No promise of contact

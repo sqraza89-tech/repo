@@ -275,3 +275,4 @@ Plan: [[2026-11-06-xloop-mari-testimonial-linkedin-ads-plan]] · approved doc `N
 - Retargeting ad set (planned 1 Dec) not built; it would need budget not yet approved
 - Recommendation: pause Ad_1 full video today; skip B3 and retargeting
 - 2 Dec: Ad_1 full video PAUSED (confirmed). Laiba B1 + Furqan B2 carry the ad set. Next check ~Fri 4 Dec
+- 3 Dec: Meta xCelerate account, Nov 1–30: reach 99,605 · impressions 183,184 · frequency 1.84 · USD 40.07 spent of 80 (on pace to 14 Dec). Decision: leave FB running as is; skip FB cutdowns (USD 40 left, gain too small)

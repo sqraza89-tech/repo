@@ -136,3 +136,4 @@ trusted_numbers: your trusted reporting · forecasting: your forecasting and dec
 
 ## 3 Dec dev answer
 - **Excluded emails (competitor/vendor domains), both tools:** no email, no Sheet row (as built). Do not show "report sent". Show instead: "Thank you for taking the assessment. Your results are shown above." No promise of contact
+- **Exclusion list owner (3 Dec):** dev keeps the competitor/vendor domain list and adds domains when sales flags them

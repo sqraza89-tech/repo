@@ -102,6 +102,8 @@ Older note: **Creatio campaign NOT approved yet (16 Nov 2026).** Nasir wants to 
 
 ### W10 · Mon 7 to Fri 11 Dec 2026 (industry: financial services)
 
+**Replaced 3 Dec 2026:** company page only, new playful social voice, no ambassador posts. The live plan (Fri 4 Dec + W10) is [[2026-12-03-xloop-social-plan-fri-4-dec-and-w10]]. The rows below are kept for reference only.
+
 | Date | Account | Post | Format |
 |---|---|---|---|
 | Mon 7 | Wasey | WS10 COBOL to Java with AI assistants | Text + photo |

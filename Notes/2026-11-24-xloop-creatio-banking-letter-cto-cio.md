@@ -52,3 +52,4 @@ F1–F3 ads in [[2026-11-24-xloop-creatio-ads-f1-f3-launch-plan]]. Audience chan
 - Salutations use the full name (no Mr./Ms.); LOLC and Apna-style "Head of Information Officer" corrected to "Head of Information Technology"; legal names tidied (Bank Alfalah, BankIslami, Dubai Islamic Bank, "formerly" removed)
 - Generator: scratchpad `gen.js` + `banks.json` (rebuild from the v2 docx if the letter changes)
 - **2 Dec 2026:** Word files in the folder replaced with letterhead-free versions (printed on pre-printed letterhead paper). The old PDFs there still show the letterhead; Sana re-exports PDFs herself
+- **3 Dec 2026:** 32 letterhead-free PDFs exported into the folder (replaced the old letterhead PDFs); all two pages

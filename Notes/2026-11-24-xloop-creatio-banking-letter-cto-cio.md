@@ -53,3 +53,10 @@ F1–F3 ads in [[2026-11-24-xloop-creatio-ads-f1-f3-launch-plan]]. Audience chan
 - Generator: scratchpad `gen.js` + `banks.json` (rebuild from the v2 docx if the letter changes)
 - **2 Dec 2026:** Word files in the folder replaced with letterhead-free versions (printed on pre-printed letterhead paper). The old PDFs there still show the letterhead; Sana re-exports PDFs herself
 - **3 Dec 2026:** 32 letterhead-free PDFs exported into the folder (replaced the old letterhead PDFs); all two pages
+
+## Before printing (3 Dec 2026)
+
+- [ ] Test print one page on the pre-printed letterhead, at Actual size (not Fit to page)
+- [ ] Letters are dated December 1, 2026: update if posting much later
+- [ ] Confirm Khushhali Microfinance Bank's address by phone (taken from its website, footer dated 2021)
+- [ ] Envelopes can carry the full addresses from the Excel lists (letters use shortened addresses for Reliance and Askari Life)

@@ -37,11 +37,13 @@ Don't state question counts or minutes for either tool.
 | Thu 10 Dec | COBOL is still running the money | Legacy page | Case carousel, 5 slides | In design (due Tue 8) |
 | Fri 11 Dec | Poll: what's holding up your AI project? | none | Poll | No design |
 | Mon 14 Dec | Mari program thank-you | xCelerate / Mari page | Reuse Laiba B1 video | No design |
-| Tue 15 Dec | Upgrading a system that can't go down | Legacy page | Case card | Fri 11 |
+| Tue 15 Dec | **Demo video: Data & AI Readiness tool** (script below) | Readiness tool | Video ≤40s (screen recording) | Omais, by Fri 11 |
+| ~~Tue 15 Dec~~ | Immunization card moved to Mon 21 fallback |
 | Wed 16 Dec | Your banking app passed QA. Did it pass a reverse engineer? | Banking page | Case card | Fri 11 |
-| Thu 17 Dec | How many AI tools is your team using that IT hasn't approved? | AI Security tool | Single image | Tue 15 |
+| Thu 17 Dec | **Demo video: AI Security tool** (script below) | AI Security tool | Video ≤40s (screen recording) | Omais, by Tue 15 |
+| ~~Thu 17 Dec~~ | "AI tools IT hasn't approved" image dropped (the video covers it) |
 | Fri 18 Dec | Poll results | Matching tool | Results card | Wed 16 (template), numbers Fri 09:30 |
-| Mon 21 Dec | Your GPU bill has entered the chat | B10 | Carousel, 5 slides | Thu 17. **Only if B10 is refreshed by Fri 18**, else swap with Tue 22 |
+| Mon 21 Dec | Your GPU bill has entered the chat | B10 | Carousel, 5 slides | Thu 17. **Only if B10 is refreshed by Fri 18**, else run the immunization card (Tue 15 copy below) instead |
 | Tue 22 Dec | Your CRM is a very expensive address book | Creatio page | Single image | Fri 18 |
 | Wed 23 Dec | xLoop 2026, wrapped | Readiness tool | Carousel, 6 slides | Fri 18 |
 | Fri 25 Dec | Quaid-e-Azam Day + Christmas | none | Greeting card | Mon 21 |
@@ -223,6 +225,41 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
 - **Caption:**
   > Happy New Year from all of us at xLoop. Here's to building what's next, together.
 - **Hashtags:** #HappyNewYear #2027
+
+---
+
+## Demo video scripts (Sana, 7 Dec): one tool per video, max 40 seconds
+
+**For Omais:** record the real tools with a test account and a made-up company. Put a small "Example results" label on every results screen. Don't show a real person's name or a real company, and don't present the example as a client story. On-screen text only, no voiceover needed. Captions burned in, 4:5.
+
+### Video 1: Data & AI Readiness Assessment (Tue 15 Dec 2026, 38s)
+
+| Scene | Time | Visuals | On-screen text |
+|---|---|---|---|
+| 1 | 0–4s | Someone at a laptop, an AI project plan on screen | Planning AI? Check your data first. |
+| 2 | 4–10s | Screen recording: landing page, click Start, answer "If two teams report the same number, do they match?" | Plain questions. About 6 minutes. |
+| 3 | 10–15s | Answers sped up, progress bar moving | No login. Results before any form. |
+| 4 | 15–23s | Results page: the 2×2 and the three scores animate in | 3 scores: Data Foundation · AI Delivery · Safe to Scale |
+| 5 | 23–30s | Result headline + blocker names highlighted | See what will stall your AI before it does. |
+| 6 | 30–35s | Full report PDF pages flick past, "90-day first move" highlighted | Know exactly what to fix first. |
+| 7 | 35–38s | End card, logo | Free Data & AI Readiness Assessment · xloopdigital.com/ai-readiness-assessment |
+
+### Video 2: AI Security Assessment (Thu 17 Dec 2026, 38s)
+
+| Scene | Time | Visuals | On-screen text |
+|---|---|---|---|
+| 1 | 0–4s | A team using AI chat tools at their desks | Your team uses AI. Is it secured? |
+| 2 | 4–10s | Screen recording: landing page, Start, progress "Area 1 of 9" | Nine areas. No account needed. |
+| 3 | 10–15s | Answers sped up through the areas | Prompts, data, models, agents, vendors. |
+| 4 | 15–22s | Results: overall score + tier headline ("You have the basics. They weren't built for AI.") | Your score and tier, instantly. |
+| 5 | 22–29s | Nine domain bars, strongest area + priority highlighted | See your strongest area, and what to fix first. |
+| 6 | 29–34s | Report PDF pages, then the "Book a 30 Minute AI Security Review" button | A full report, area by area. |
+| 7 | 34–38s | End card, logo | Free AI Security Assessment · xloopdigital.com/ai-security-assessment |
+
+**Captions (2 lines each):**
+- Video 1: "A lot of AI projects stall on the data, not the AI. Here's how to find out where yours stands before you start. Link in the comments 👇" · #AIReadiness #DataStrategy #ArtificialIntelligence
+- Video 2: "AI security isn't the same as IT security. Prompts, agents and vendors bring new ways in. Check yours in one sitting, link in the comments 👇" · #AISecurity #AIGovernance #CyberSecurity
+- First comment: the tool's link
 
 ---
 

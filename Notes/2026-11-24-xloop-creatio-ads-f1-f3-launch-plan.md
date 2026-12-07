@@ -180,3 +180,4 @@ Related: [[2026-11-25-xloop-linkedin-restart-plan-and-site-status]]
 
 **2 Dec check (live):** ad set USD 51.70 spent (~USD 10/day, on pace), 9K reach. 92pct: USD 22.90, CTR 0.29% (most spend, worst). OneView: USD 17.64, CTR 0.46%. AIAgents: USD 11.16, CTR 0.91% (best, least spend). Banks engaging: Meezan, UBL, HBL (+ K-Electric). Recommendation: pause Creatio_92pct so budget shifts to AI Agents + OneView. +USD 80 to 24 Dec still unconfirmed
 - 2 Dec: Creatio_92pct PAUSED (confirmed). OneView + AIAgents carry the ad set. Next check ~Fri 4 Dec
+- 7 Dec check: ad set 13K reach, ~USD 100 spent (on pace to USD 200 by 16 Dec), cost per 1k reached up to USD 7.92 (from 5.76). AIAgents 9K reach, CTR 0.76% · OneView 7K, 0.4%. No changes. +USD 80 to 24 Dec must be decided by Nasir before 16 Dec

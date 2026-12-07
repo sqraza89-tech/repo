@@ -276,3 +276,4 @@ Plan: [[2026-11-06-xloop-mari-testimonial-linkedin-ads-plan]] · approved doc `N
 - Recommendation: pause Ad_1 full video today; skip B3 and retargeting
 - 2 Dec: Ad_1 full video PAUSED (confirmed). Laiba B1 + Furqan B2 carry the ad set. Next check ~Fri 4 Dec
 - 3 Dec: Meta xCelerate account, Nov 1–30: reach 99,605 · impressions 183,184 · frequency 1.84 · USD 40.07 spent of 80 (on pace to 14 Dec). Decision: leave FB running as is; skip FB cutdowns (USD 40 left, gain too small)
+- 7 Dec check (LinkedIn, 7 Nov–6 Dec view): total USD 302. Mari ad set 27K reach, ~USD 202 spent (~USD 10/day since 2 Dec, on pace to USD 280 by 14 Dec). Laiba 16K reach, CTR 1.5% · Furqan 7.1K, 0.73%. No changes; let it run out 14 Dec

@@ -121,6 +121,8 @@ Older note: **Creatio campaign NOT approved yet (16 Nov 2026).** Nasir wants to 
 
 ### W11 to W13 · 14 Dec 2026 to 1 Jan 2027
 
+**W11 brief (7 Dec 2026):** [[2026-12-07-xloop-social-brief-week-of-2026-12-14]]. Company page only: Mon 14 Mari thank-you, Tue 15 CP42, Wed 16 CP32, Thu 17 CP43, Fri 18 poll results (CP44 Serefin parked).
+
 Industry weeks: healthcare (W11), retail (W12), logistics (W13). Full rows in the Excel
 (CP42 to CP52, MN11 to MN13, DA13 to DA16, IS15 to IS16, WS11 to WS12, MH15 to MH16).
 

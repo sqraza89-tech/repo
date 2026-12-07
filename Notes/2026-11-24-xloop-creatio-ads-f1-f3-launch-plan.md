@@ -175,9 +175,10 @@ Related: [[2026-11-25-xloop-linkedin-restart-plan-and-site-status]]
 - [ ] Devs: simple Creatio section/page on the site (what it is, AI agents, implemented by xLoop, booking form); then swap the 3 ads' URL to it
 - [ ] Check the contact form records `source=creatio-ads`
 - **27 Nov: Nasir wants 4 weeks.** 4 weeks (27 Nov–24 Dec) at LinkedIn's USD 10/day minimum = USD 280, so USD 200 won't save. Plan: launch now 27 Nov–16 Dec at USD 200 (20 days); ask Nasir for +USD 80
-- [ ] If Nasir OKs +USD 80: raise budget to USD 280 and end date to 24 Dec at **both** campaign and ad set level (ads keep running)
+- [x] ~~If Nasir OKs +USD 80:~~ (declined 7 Dec) raise budget to USD 280 and end date to 24 Dec at **both** campaign and ad set level (ads keep running)
 - [ ] Optional: upload SBP scheduled-banks list as an AND condition, to match the December letter recipients
 
 **2 Dec check (live):** ad set USD 51.70 spent (~USD 10/day, on pace), 9K reach. 92pct: USD 22.90, CTR 0.29% (most spend, worst). OneView: USD 17.64, CTR 0.46%. AIAgents: USD 11.16, CTR 0.91% (best, least spend). Banks engaging: Meezan, UBL, HBL (+ K-Electric). Recommendation: pause Creatio_92pct so budget shifts to AI Agents + OneView. +USD 80 to 24 Dec still unconfirmed
 - 2 Dec: Creatio_92pct PAUSED (confirmed). OneView + AIAgents carry the ad set. Next check ~Fri 4 Dec
 - 7 Dec check: ad set 13K reach, ~USD 100 spent (on pace to USD 200 by 16 Dec), cost per 1k reached up to USD 7.92 (from 5.76). AIAgents 9K reach, CTR 0.76% · OneView 7K, 0.4%. No changes. +USD 80 to 24 Dec must be decided by Nasir before 16 Dec
+- 7 Dec: Nasir will NOT approve the extra USD 80. USD 200 is final; Creatio ends 16 Dec as set. Closed.

@@ -13,6 +13,7 @@ Related: [[2026-10-05-xloop-legacy-system-modernization-page-content-v2]] · [[2
 ## Cloud & Hyperscaling updates (25 Nov): not live yet; change list for design in `2026-11-25-xloop-cloud-page-updates-since-approval.docx` (Snowflake wording, CTAs, answer first lines, 4 field form)
 
 ## Live audit 21 Nov: Data & AI Consulting + xCelerate live (`2026-11-21-xloop-live-audit-data-ai-consulting-and-xcelerate.docx`). xCelerate missing Misbah changes; Data & AI card still SAP; menu still pre revamp
+## Live QA 7 Dec: homepage, Consulting, DT, Creatio, Banking, Applied AI, xCelerate, legal, both tools (`2026-12-07-xloop-live-qa-rebranded-pages-and-tools.md`). Urgent: homepage xVision stats; SAP wording on 3 pages; menu. Chat Genie removed, App Pilot 301 to LLMs, keep HR App Pilot only
 
 ## Homepage link answers (24 Nov, for Zeeshan)
 - "See Our Case Studies" → homepage case studies section anchor, NOT /portfolio (portfolio pages still have template bugs: HBL Beythak/Upwork, Eatsy 9GAG/Fueled, Alfalah "Digital Dining"; and they name clients)

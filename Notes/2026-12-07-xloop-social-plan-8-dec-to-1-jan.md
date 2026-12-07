@@ -32,7 +32,7 @@ Don't state question counts or minutes for either tool.
 
 | Date | Post | Links to | Format | Design due |
 |---|---|---|---|---|
-| **Tue 8 Dec** | **Got data or chaos? (diagnostics launch)** | Both tools | Single image | **Today (Mon 7)** |
+| **Tue 8 Dec** | **Planning AI Agents? Start with your foundations (diagnostics launch)** | Both tools | Single image | **Today (Mon 7)** |
 | Wed 9 Dec | Nobody reads a 40-page fund report | LLM page | Case carousel, 4 slides | In design (due today) |
 | Thu 10 Dec | COBOL is still running the money | Legacy page | Case carousel, 5 slides | In design (due Tue 8) |
 | Fri 11 Dec | Poll: what's holding up your AI project? | none | Poll | No design |
@@ -52,21 +52,20 @@ Occasions I checked and left out: Human Rights Day (10 Dec), South Africa Day of
 
 ---
 
-## Tue 8 Dec 2026: Got data or chaos? (diagnostics launch)
+## Tue 8 Dec 2026: Planning AI Agents? (diagnostics launch) · FINAL (Sana, 7 Dec)
 
-- **ICP:** ICP1 + ICP3 · **Format:** Single image 1080×1350 (fast, same-day design)
-- **On visual:**
-  - Got data or chaos?
-  - Find out before 2027 does.
-  - Two free diagnostics: **Data & AI Readiness** · **AI Security**
-  - Get your score · xLoop logo
-- **Design note:** borrow the homepage hero style so the post and the site match. Optional: a phone mockup of the readiness results screen
+- **ICP:** ICP1 + ICP3 · **Format:** Single image 1080×1350
+- **On visual (Sana's version, replaces "Got data or chaos?"):**
+  - Planning AI Agents? Start with your foundations.
+  - Get a free assessment of: Data & AI Readiness · AI Security Exposure
+  - Get your score. See the gaps. Prioritize what matters.
+  - Links in the comments 👇
 - **Caption:**
-  > Our new site asks one question. The diagnostics answer it for your company.
+  > Many teams start investing in AI before checking whether their data, systems and security are ready for it.
   >
-  > Both are free. Links in the comments 👇
-- **First comment:** Data & AI Readiness: `xloopdigital.com/ai-readiness-assessment` · AI Security: `xloopdigital.com/ai-security-assessment`
-- **Hashtags:** #DataStrategy #AIReadiness #AISecurity
+  > Find out where you stand in a few clicks. Links in the comments 👇
+- **First comment:** xloopdigital.com/ai-readiness-assessment · xloopdigital.com/ai-security-assessment
+- **Hashtags:** #ArtificialIntelligence #DataStrategy #AISecurity
 
 ## Wed 9 Dec 2026: Nobody reads a 40-page fund report
 

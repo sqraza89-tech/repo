@@ -35,6 +35,7 @@ Data & AI Consulting (`/ai-consultancy`) · Applied AI · Digital Transformation
 ## Next steps
 - [ ] Sana: send the dev message (in chat, 7 Dec)
 - [ ] Recheck after dev fixes: homepage, Consulting, DT, blog, menu, redirects
+- [ ] Sana: send Zeeshan the even scores email and PDF fix on 8 Dec (spec in the AI Security workflows md); his priority is xCelerate first
 - [ ] Not live yet: HR App Pilot, xVision, xServe, xLab hub, Cloud, Data Analytics, Mining, About, Careers pages
 
 ## Dev follow ups (7 Dec)

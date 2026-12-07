@@ -5,6 +5,8 @@ tags: [xloop, linkedin, social, weekly-brief, design-brief, w11, healthcare]
 
 # xLoop social brief: W11, Mon 14 to Fri 18 Dec 2026 (healthcare week)
 
+> **Superseded 7 Dec 2026** by [[2026-12-07-xloop-social-plan-8-dec-to-1-jan]] (coffee post dropped, new 3-week plan).
+
 Generated Mon 7 Dec (the Friday run didn't save a brief, so this one covers next week). This week's posts (Mon 7 to Fri 11) are already briefed in [[2026-12-03-xloop-social-plan-fri-4-dec-and-w10]]. Omais finishes that queue first: Wed 9 case carousel (due **today**), Thu 10 COBOL carousel (due Tue 8).
 
 **Sources:** master schedule [[2026-11-16-xloop-social-posting-master-schedule]] (W11 rows), the Excel calendar v4 (CP42 to CP44, CP32), and the 3 Dec plan, which changes the rules: company page only, no ambassador posts, playful social voice, link only live pages.

@@ -207,7 +207,7 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
 - **ICP:** ICP1 + ICP2 · **Format:** Single image 1080×1350
 - **On visual:**
   - Your 2027 AI plan, in one honest score.
-  - Data · AI · Safe AI
+  - Data Foundation · AI Delivery · Safe to Scale
   - Free Data & AI Readiness Assessment
 - **Caption:**
   > Budgets are being signed this month. Know your gaps before you sign yours.
@@ -215,7 +215,7 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
   > Link in the comments.
 - **First comment:** `xloopdigital.com/ai-readiness-assessment`
 - **Hashtags:** #AIStrategy #AIReadiness #2027Planning
-- **Check:** confirm the tool's three score names match "Data · AI · Safe AI" before design (change the line if they don't)
+- **Check:** the three score names are the tool's own (v4 spec)
 
 ## Fri 1 Jan 2027: Happy New Year
 
@@ -252,5 +252,4 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
 - [ ] Sana: post Tue 8 at 10:00 with both tool links in the first comment
 - [ ] Fri 11: Claude drafts the Mari thank-you caption from the final numbers
 - [ ] Fri 18: decide the Mon 21 GPU post (B10 refreshed or not)
-- [ ] Confirm the readiness tool's three score names for Tue 29
 - [ ] Optional: confirm one extra fact for the 2026 wrapped carousel (e.g. NEPRA audits)

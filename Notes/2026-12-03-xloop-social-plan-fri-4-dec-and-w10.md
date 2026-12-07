@@ -5,6 +5,8 @@ tags: [xloop, linkedin, social, weekly-brief, design-brief, w9, w10, voice]
 
 # xLoop social: Fri 4 Dec + W10 (Mon 7 to Fri 11 Dec 2026)
 
+> **Superseded 7 Dec 2026** by [[2026-12-07-xloop-social-plan-8-dec-to-1-jan]] (coffee post dropped, new 3-week plan).
+
 This replaces the W10 rows in [[2026-11-16-xloop-social-posting-master-schedule]] and the Fri 4 Dec row in [[2026-11-27-xloop-social-brief-week-of-2026-11-30]].
 
 ## What changed (Sana, Thu 3 Dec 2026)

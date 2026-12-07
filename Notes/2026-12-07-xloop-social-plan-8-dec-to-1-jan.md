@@ -75,7 +75,7 @@ Slides as briefed on 3 Dec (P-06, anonymous). **Changes:** first comment goes to
 - **Caption:**
   > Investors have questions at 11 pm. Fund reports don't answer back.
   >
-  > Here's how we build assistants on your own data. Link in the comments.
+  > Here's how we build AI assistants on a company's own data. Link in the comments 👇
 - **Hashtags:** #WealthManagement #GenerativeAI #FinTech
 
 ## Thu 10 Dec 2026: COBOL is still running the money

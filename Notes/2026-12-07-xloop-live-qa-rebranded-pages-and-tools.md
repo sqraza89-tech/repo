@@ -36,3 +36,9 @@ Data & AI Consulting (`/ai-consultancy`) · Applied AI · Digital Transformation
 - [ ] Sana: send the dev message (in chat, 7 Dec)
 - [ ] Recheck after dev fixes: homepage, Consulting, DT, blog, menu, redirects
 - [ ] Not live yet: HR App Pilot, xVision, xServe, xLab hub, Cloud, Data Analytics, Mining, About, Careers pages
+
+## Dev follow ups (7 Dec)
+- Homepage hero button also → "Book a Data & AI Readiness Review"
+- Digital Transformation partners: add the Creatio logo, "Five technology ecosystems" → "Six technology ecosystems"
+- AI Security even scores: results page only for now; email and PDF fix in the next round
+- SAP retailer wording: replace everywhere it appears (DAC At a glance, Legacy proof card, blog, six older service pages) with the MySQL wording. Cards use the standard text; one line spots use "Moved a leading South African retailer's reporting from MySQL to Snowflake, cutting report refresh time from five to six hours to 10 to 15 minutes."; At a glance uses "Snowflake reporting platform for a leading South African retailer (refresh time cut from hours to minutes)"

@@ -328,3 +328,10 @@ Each block names the lowest scoring domain. The steps follow the workbook's ques
 **Dev answers (27 Nov):** rescaled scoring confirmed for the build (not sum/172); lead A depends on it.
 
 **Dev answer (3 Dec):** excluded emails see "Thank you for taking the assessment. Your results are shown above." instead of "report sent"; no email, no Sheet row (same in both tools).
+
+## Even scores in the email and PDF (decided 7 Dec, for dev after xCelerate)
+When all nine domains score the same:
+- **Email:** drop "Your strongest area… Your priority…". Use: "Your scores are even across all nine areas, so we'd start with governance: it decides who owns and checks every other control." Keep the Governance & Accountability block (the tie rule already picks the first domain in workbook order)
+- **Overlay "several low areas":** if all nine are under 25%, use "All nine areas scored under 25%. Your report covers each one; we'd start with governance." instead of listing nine names
+- **PDF:** replace the two "Strongest area" and "Priority focus area" boxes with one box, "Even across all nine areas", and the same governance line. Domain pages unchanged
+- Partial ties (some domains equal, not all): no change, current tie rule applies

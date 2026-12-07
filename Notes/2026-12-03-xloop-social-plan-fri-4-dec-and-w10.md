@@ -31,7 +31,7 @@ This replaces the W10 rows in [[2026-11-16-xloop-social-posting-master-schedule]
 - Blog: [AI in Banking: Where It Works](https://xloopdigital.com/insights/blogs/ai-in-banking-where-it-works-what-it-takes-and-why-it-matters)
 - Service: `/services/legacy-system-modernization` (new copy)
 - Mon 7: B10 at `/insights/blogs/building-scalable-ai-infrastructure-real-world-lessons` (same URL, refreshed)
-- Fri 4 / Mon 7: AI Security Assessment + Data & AI Readiness Assessment (get the URLs from the devs once they're live)
+- Tools (both confirmed live 7 Dec 2026): AI Security Assessment `https://www.xloopdigital.com/ai-security-assessment` · Data & AI Readiness Assessment `https://www.xloopdigital.com/ai-readiness-assessment`
 - Not live yet: B8, B9, B11 and U06. Nothing links to them
 
 ## Design queue for Omais (in order)

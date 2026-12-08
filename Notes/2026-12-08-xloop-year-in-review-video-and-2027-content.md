@@ -7,7 +7,32 @@ tags: [xloop, linkedin, video-script, year-in-review, new-year, 2027, occasions]
 
 Part of [[2026-12-07-xloop-social-plan-8-dec-to-1-jan]]. The video **replaces the "2026 wrapped" carousel on Wed 23 Dec 2026** (same facts, stronger format). Format follows the GeshidoCon style: punchy 2 to 6 word lines, montage, an impact frame, then the logo.
 
-## Year-in-review video (Wed 23 Dec 2026, ~48s, 4:5, captions burned in)
+## Year-in-review video: FINAL copy (Sana, 8 Dec 2026)
+
+Sana's version replaces the earlier scene table. One line per screen, 3 to 4s each, about 45s in total. Visuals: Omais/editor match each line with team, work and screen footage, using the footage list below.
+
+| # | On-screen text | Visual idea |
+|---|---|---|
+| 1 | **2026.** | Black screen, the year types in |
+| 2 | Some of the most important work isn't always visible. | Slow push-in on the team at work |
+| 3 | It's the data behind decisions. | Dashboard / data pipeline animation |
+| 4 | The systems behind operations. | Code, servers, legacy to cloud |
+| 5 | The security behind trust. | Security dashboard, lock motif |
+| 6 | This year, we helped organizations strengthen each of them. | Team montage |
+| 7 | 8 countries served · Creatio partnership · Data / AI / Cloud / Security · Power sector audits · 44 graduates placed into jobs | One item per beat, fast cuts (Creatio lockup, Mari photos, control room) |
+| 8 | 57+ projects · 32+ clients · 40+ certifications · *since 2022* | Impact frame, numbers count up |
+| 9 | To our clients, partners, and team, thank you for your trust. | Team photo |
+| 10 | For 2027, the foundations are stronger and the opportunities are bigger. | Brand background |
+| 11 | xLoop logo outro | — |
+
+**Two edits on top of Sana's text (accuracy):**
+- Line 8 adds "since 2022": the deck numbers are totals since founding, and line 6 says "this year"
+- Line 7: "44 graduates placed into jobs", because "44 graduates" alone doesn't say what they are
+- Check: the corporate deck says "40 certifications". Keep "40+" only if the count has gone up since
+
+## Earlier draft (superseded by the final copy above)
+
+### Scene table v1 (not used)
 
 | Scene | Time | Visuals | On-screen text |
 |---|---|---|---|
@@ -71,6 +96,6 @@ No change. Links to the readiness tool.
 
 ## Next steps
 
-- [ ] Sana: confirm scene 7 (NEPRA audits started in 2026) and scene 8 numbers, or drop them
+- [x] Sana kept the power sector audits and the deck numbers (8 Dec)
 - [ ] Sana: brief the editor this week. Footage list above. Final cut by Fri 18 Dec
 - [ ] Omais: New Year card by Wed 23 Dec, resolutions carousel by Wed 30 Dec

@@ -45,10 +45,11 @@ Don't state question counts or minutes for either tool.
 | Fri 18 Dec | Poll results | Matching tool | Results card | Wed 16 (template), numbers Fri 09:30 |
 | Mon 21 Dec | Your GPU bill has entered the chat | B10 | Carousel, 5 slides | Thu 17. **Only if B10 is refreshed by Fri 18**, else run the immunization card (Tue 15 copy below) instead |
 | Tue 22 Dec | Your CRM is a very expensive address book | Creatio page | Single image | Fri 18 |
-| Wed 23 Dec | xLoop 2026, wrapped | Readiness tool | Carousel, 6 slides | Fri 18 |
+| Wed 23 Dec | **xLoop 2026 year-in-review video** (replaces the carousel; script in [[2026-12-08-xloop-year-in-review-video-and-2027-content]]) | Readiness tool | Video ~48s | Editor, Fri 18 |
 | Fri 25 Dec | Quaid-e-Azam Day + Christmas | none | Greeting card | Mon 21 |
 | Tue 29 Dec | Planning 2027? Start with a score | Readiness tool | Single image | Wed 23 |
 | Fri 1 Jan | Happy New Year 2027 | none | Greeting card | Wed 23 |
+| Tue 5 Jan 2027 | 2027 AI resolutions you'll actually keep | Readiness tool | Carousel, 6 slides | Wed 30 Dec |
 
 Occasions I checked and left out: Human Rights Day (10 Dec), South Africa Day of Reconciliation (16 Dec, too thin for one post), Qatar National Day (18 Dec, Qatar is out of scope), and 16 Dec dates that are sensitive in Pakistan.
 

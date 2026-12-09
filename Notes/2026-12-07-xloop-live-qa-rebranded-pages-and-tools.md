@@ -43,3 +43,8 @@ Data & AI Consulting (`/ai-consultancy`) · Applied AI · Digital Transformation
 - Digital Transformation partners: add the Creatio logo, "Five technology ecosystems" → "Six technology ecosystems"
 - AI Security even scores: results page only for now; email and PDF fix in the next round
 - SAP retailer wording: replace everywhere it appears (DAC At a glance, Legacy proof card, blog, six older service pages) with the MySQL wording. Cards use the standard text; one line spots use "Moved a leading South African retailer's reporting from MySQL to Snowflake, cutting report refresh time from five to six hours to 10 to 15 minutes."; At a glance uses "Snowflake reporting platform for a leading South African retailer (refresh time cut from hours to minutes)"
+
+## Recheck 10 Dec 2026
+- Fixed: SAP wording (Consulting, DT), DT "Six technology ecosystems", Creatio H2, menu (Chat Genie gone), 301s for chat-genie, app-pilot, xCrowdIQ
+- Still live: homepage "99.7% Detection Rate · $50M Recalls Prevented" and "two scores" (resent to Zeeshan)
+- Security: NEPRA fixed (H1, title, Regulations 4 to 11); AI Security and Cybersecurity pages still old copy; `/xsecurity` 404; B8 blog built but not published

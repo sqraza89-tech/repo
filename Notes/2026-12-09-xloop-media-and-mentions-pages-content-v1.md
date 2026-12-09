@@ -83,7 +83,7 @@ For interviews, comments or press information, email info@xloopdigital.com. We r
 | **xLoop Launches in Qatar** | Remove the xCrowdIQ paragraph (product retired, page redirects). "XLoop Middle East" → "xLoop Middle East". Related link: [xLab AI products](/xlab) |
 | **Eyhab Burki featured by Qatar Global Leaders** | Meta description is copied from the RTW article. Replace with: `Eyhab Burki, CEO of xLoop Middle East, is featured by Qatar Global Leaders for his work on AI and enterprise consulting across the region.` "6-Minute Read" → "6 min read". Related link: [Data and AI consulting](/ai-consultancy) |
 | **Mir Nasir in "25 Early Adoption Stories"** | Fix the broken sentence "…solutions such as. xVision helped…" → "…solutions such as xVision helped…". Related link: [xVision](/xlab/xVision) |
-| **Bank of Punjab and xVision** | Typo "Prevention of unauthorize access" → "Prevention of unauthorized access". Related link: [xVision](/xlab/xVision). See internal note before any other change |
+| **Bank of Punjab and xVision** | Typo "Prevention of unauthorize access" → "Prevention of unauthorized access". Related link: [xVision](/xlab/xVision) |
 | **Bridgers partnership** | "organisation" → "organization" |
 | **RTW partnership** | Related link: [AI agents and autonomous systems](/services/ai-agents-and-autonomous-systems) |
 | **TPL Trakker partnership** | Related link: [Digital transformation services](/services/digital-transformation) |
@@ -92,7 +92,7 @@ For interviews, comments or press information, email info@xloopdigital.com. We r
 
 ## Internal notes (not for design)
 
-- **Bank of Punjab page (published 2 Dec 2025) says xLoop "partnered with BOP to introduce xVision".** The BOP bid opens 10 Dec 2026. If that partnership was real, the page helps the bid; if it was only a proposal, a public evaluator could read it as an overstated claim. Only Mir Nasir knows. One question for him: "Was the Dec 2025 BOP xVision announcement a real partnership?" If no, dev unpublishes the page (301 to `/xlab/xVision`). Until he answers, only the typo fix goes ahead
+- **Bank of Punjab page (published 2 Dec 2025):** the xVision partnership with BOP was real (Sana, 9 Dec 2026). Page stays; only the typo fix and the related link
 - **Why no rewrites:** press releases are dated records. Rewriting old news changes what was announced on that date. Fixes are limited to errors, unapproved claims, retired products and SEO structure
 - **Qatar:** Qatar promotion is outside marketing's scope (Sep 2026). The Qatar pages stay; only the retired product line and the typo change
 - **Why 5 filters:** 13 overlapping filters (Strategic Partnerships and Ecosystem on the same cards, "Nasir's featured", "Eyhab's Feature") made the list hard to scan; each article now sits in one category
@@ -101,5 +101,5 @@ For interviews, comments or press information, email info@xloopdigital.com. We r
 
 ## Next steps
 - [ ] Sana: send Part A to design and Part B to dev
-- [ ] Sana: ask Mir Nasir the one BOP question
+- [x] BOP partnership confirmed real (Sana, 9 Dec)
 - [ ] Later: case study pages (Release 2)

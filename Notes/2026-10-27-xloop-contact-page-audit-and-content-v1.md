@@ -131,6 +131,8 @@ Yes. We have served clients in eight countries and work remotely with teams in o
 
 ## Internal notes (not for design)
 
+- Eyebrow decided 10 Dec 2026 (Sana): "Start a project or ask a question", so it differs from the H1 and tells visitors who the page is for
+
 ### Audit: what the live page does today (27 Oct)
 
 **What's on the page:** a slogan H1, one paragraph, and a form. Nothing else. Offices are only in the footer.

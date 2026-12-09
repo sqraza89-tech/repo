@@ -18,6 +18,11 @@ tags: [xloop, iso-27001, infosec, access-control, marketing]
 - MFA on most accounts; some design tools use shared logins (tools not yet named)
 - IT handles offboarding; no marketing access review ever done
 
+## Sana's edits (9 Dec, in her own copy, not the vault file)
+- Website build: **1 developer** in Production (not 2)
+- Omais also does animation; Rafay also helps with xLoop's own web design
+- Marketing has never received the RACI matrix; MKT-01 evidence now asks Infosec to share it
+
 ## Gaps declared in the answers
 - No quarterly access review (first planned Dec 2026)
 - No backup admin; no privileged/shared access register
@@ -30,3 +35,4 @@ tags: [xloop, iso-27001, infosec, access-control, marketing]
 - [ ] Upload filled file to OneDrive and reply to Humza by 9 Dec
 - [ ] Run first marketing access review in Dec 2026 with Infosec
 - [ ] Nominate a backup admin
+- [ ] Get the RACI matrix from Humza/HR and update it with team changes

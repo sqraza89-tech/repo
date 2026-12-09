@@ -31,11 +31,24 @@ tags: [xloop, site-revamp, media-and-mentions, press-releases, pr, dev-handoff, 
 **Second section H2:** Beyond the Build *(unchanged)*
 Life at xLoop: team events, learning sessions and the moments that shape our culture.
 
-**Media contact block (new, above the newsletter):**
+**Media contact block (new, above the closing band):**
 **H2:** Media Requests
 For interviews, comments or press information, email info@xloopdigital.com. We reply within two business days.
 
-**Newsletter block:** keep it, but make "Get Tomorrow's Tech & Leadership Insights in Your Inbox" an H2, not an H1 (this applies to every page that shows it, including all article pages; "Discover New Ideas" also becomes an H2).
+**Remove the newsletter block everywhere on the site** (xLoop isn't running a newsletter; Sana, 10 Dec 2026). That includes "Get Tomorrow's Tech & Leadership Insights in Your Inbox" with its Subscribe field, and the "Newsletter Signup" box in the article sidebar.
+
+**Replace it with this closing band** (same spot, on every page that had the newsletter):
+
+**H2:** Find Out Where to Start With Data and AI
+Two free assessments with results on screen before any form: one for data and AI readiness, one for AI security.
+**Buttons:** Take the Data & AI Readiness Assessment → `/ai-readiness-assessment` · Take the AI Security Assessment → `/ai-security-assessment`
+
+**On press article pages, the sidebar box becomes:**
+**H3:** Media Requests
+For interviews, comments or press information, email info@xloopdigital.com.
+
+**On blog article pages,** the sidebar keeps the specialist form from the 11 Nov sidebar copy; only the newsletter box goes.
+
 
 ### Category for each article
 
@@ -64,7 +77,7 @@ For interviews, comments or press information, email info@xloopdigital.com. We r
 ## Part B · Fixes on the article pages (for dev)
 
 ### On every article page
-- **One H1 only** (the headline). The newsletter heading and "Discover New Ideas" become H2s
+- **One H1 only** (the headline). "Discover New Ideas" becomes an H2; the newsletter block is removed everywhere
 - **Schema:** add `NewsArticle` (headline, datePublished, image, author and publisher = xLoop Digital Organization) and BreadcrumbList. Today there is only Organization and WebSite
 - **Date format:** 15 October 2025 (some show "Oct 15, 2025", "March 02, 2026")
 - **Read time:** one format, "5 min read" (one page says "6-Minute Read")
@@ -91,6 +104,8 @@ For interviews, comments or press information, email info@xloopdigital.com. We r
 | **Supply Chain AI Podcast** | Related link: [Transport and logistics](/industries/transports-and-logistics) |
 
 ## Internal notes (not for design)
+
+- Newsletter removed sitewide (Sana, 10 Dec 2026): no newsletter exists, so a subscribe box collects emails nobody answers. The closing band sends readers to the two live tools, which produce scored leads. Plain HTML with descriptive link text helps search and AI answers; one clear next step per page is easier to scan than a subscribe field
 
 - **Bank of Punjab page (published 2 Dec 2025):** the xVision partnership with BOP was real (Sana, 9 Dec 2026). Page stays; only the typo fix and the related link
 - **Why no rewrites:** press releases are dated records. Rewriting old news changes what was announced on that date. Fixes are limited to errors, unapproved claims, retired products and SEO structure

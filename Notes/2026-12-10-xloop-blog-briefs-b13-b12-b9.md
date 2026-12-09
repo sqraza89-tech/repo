@@ -20,3 +20,24 @@ B10 (cloud and GPU, "2027 Guide") goes live this week. These are the next three 
 | Byline / review | Wasey Siddique · Daniyal + delivery lead | Daniyal Abbasi · Humza (security section) | Muhammad Humza · Farrukh Feroze |
 
 **Known gaps to flag in the drafts:** B13 has no detail beyond scale, connectivity and the Java upgrade (offline sync, zero downtime are not confirmed). B12: SBP AI guidance status must be checked on publish day; all clients anonymous. B9: no timeline unless xSecurity confirms one.
+
+## Updated schedule (10 Dec 2026, Sana on leave 18 Dec to 4 Jan)
+All December content goes to dev by Wed 16 Dec 2026 so it can be built and scheduled.
+
+| Publish | Blog | Draft |
+|---|---|---|
+| This week | B8 AI Red Teaming vs Penetration Testing | built, Sana asked Zeeshan to publish |
+| Week of Mon 14 Dec 2026 | B10 GenAI Infrastructure (2027 Guide) | designed |
+| Mon 21 Dec 2026 | B12 AI in Banking (refresh) | [[2026-12-10-xloop-blog-b12-ai-in-banking-refresh]] |
+| Wed 23 Dec 2026 | B14 AI in Retail (2027 update, refresh) | [[2026-12-10-xloop-blog-b14-ai-in-retail-refresh]] |
+| Mon 28 Dec 2026 | B9 What an AI Security Assessment Covers | [[2026-12-10-xloop-blog-b9-ai-security-assessment-what-it-covers]] |
+| Wed 30 Dec 2026 | B17 How to Choose an AI Development Partner | [[2026-12-10-xloop-blog-b17-how-to-choose-an-ai-development-partner]] |
+
+- B13 (immunization case study) moves to January: needs delivery facts not yet confirmed
+- B11 (ISO 42001) stays in January
+- Homepage "99.7% / $50M" stays as is (Sana, 10 Dec)
+
+## Next steps
+- [ ] Reviewers check drafts: Daniyal (B12, B17), Humza (B12 security, B9), Farrukh (B9, B17), Irfan (B14)
+- [ ] Send the four docx files to dev by Wed 16 Dec 2026
+- [ ] LinkedIn posts for 14 Dec to 4 Jan, to the team by Wed 16 Dec 2026

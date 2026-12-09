@@ -123,3 +123,10 @@ Related: [[2026-10-05-xloop-legacy-system-modernization-page-content-v2]] · [[2
 - [ ] xCelerate: Ali Abbasi to answer the [CONFIRM] items, then send to design
 - [x] xCelerate hub aligned to the new "Which Program Fits" table (19 Nov, Zeeshan feedback): from 10 days corporate, 20 weeks sponsored + bootcamps (AI, Data Engineering). Paste list given to Sana for her docx
 - [x] xCelerate inner pages aligned (19 Nov, Sana): catalog courses replaced by delivered programs; bootcamps 20 weeks, tracks AI + Data Engineering; sponsored 20 weeks. Full set: `2026-11-19-xloop-xcelerate-pages-content-v1.2.docx` (includes Sana's v1.1 edits). Open for Misbah: bootcamp hours/week, capstone weeks, tool list, open cohort scheduling
+
+## Industry pages check (10 Dec 2026)
+- Live on new copy: Banking & Finance
+- Old design and copy, new content ready for design: Energy & Utilities, Healthcare, Retail & eCommerce, Transport & Logistics
+- New page, not built: Mining (`/industries/mining` 404); open items resolved 10 Dec
+- Retire with 301 (no new content): Manufacturing → `/industries/mining` · Smart Cities → `/services/computer-vision` · Telco/ICT → `/services/data-analytics` · EdTech → `/xcelerate` (no `/industries` index exists)
+- Industries menu after the change: Banking & Finance, Energy & Utilities, Healthcare, Retail & eCommerce, Transport & Logistics, Mining

@@ -5,7 +5,7 @@ tags: [xloop, industry-page, mining, resources, data-engineering, legacy-moderni
 
 # Mining Industry Page · Content v1 (for design handoff)
 
-**URL:** `/industries/mining` (new page; 404 today). Replaces Manufacturing in the Industries menu; 301 `/industries/manufacturing` → `/industries/mining` [CONFIRM: or to the industries index]
+**URL:** `/industries/mining` (new page; 404 today). Replaces Manufacturing in the Industries menu; 301 `/industries/manufacturing` → `/industries/mining`
 **Scope:** mining and resources companies. Data platforms and legacy modernization first (that's the delivered work), then AI for operations, safety and OT security
 **Design:** the industry page pattern set by Banking & Finance (27 Oct)
 
@@ -154,7 +154,7 @@ We migrate in waves and run old and new pipelines side by side until their outpu
 We flag them during the compatibility audit and plan how each one is rebuilt or replaced, so they don't surface as surprises halfway through the migration.
 
 **How long does a first project take?**
-An assessment and target architecture usually comes first, so the migration can be planned and funded in phases. [CONFIRM: typical length of the assessment phase.]
+An assessment and target architecture usually comes first, so the migration can be planned and funded in phases.
 
 ---
 
@@ -199,6 +199,10 @@ In 30 minutes our team will look at your data platform, the systems that feed it
 - **Solutions beyond modernization** (predictive maintenance, safety monitoring, OT security) are capabilities with proof from other industries, linked to their service pages. No mining delivery is claimed for them
 - **Platforms row** names IBM DataStage, Cloud Pak for Data and OpenShift: real technologies in the engagement, useful for search ("DataStage to Cloud Pak for Data migration"). It is not a claim of IBM partnership
 - **Resources:** the South Africa blog fits the client's market; the legacy modernization blog fits the delivered work. No mining specific blog exists
+
+### Resolved 10 Dec 2026 (decided, Sana delegated)
+- Copy stays as written: assessment and roadmap, no 30%/50% figures on the page, no assessment length
+- Manufacturing 301 goes to `/industries/mining` (there is no `/industries` index; it returns 404)
 
 ### Open [CONFIRM] items
 

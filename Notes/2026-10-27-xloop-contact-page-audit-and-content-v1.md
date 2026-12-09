@@ -29,7 +29,7 @@ tags: [xloop, contact-page, conversion, cro, lead-form, site-revamp, rebrand, se
 
 ## 1. Hero and form · `#top`
 
-**Eyebrow:** Contact
+**Eyebrow:** Start a project or ask a question
 
 **H1:** Contact xLoop
 

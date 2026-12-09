@@ -35,7 +35,7 @@ Current H1: "Building Scalable AI Infrastructure: Lessons from Real-World Implem
 |---|---|
 | Title tag | `Infrastructure for Generative AI Workloads: How to Choose` (57 chars) |
 | Meta description | `Choose GenAI infrastructure by workload, not the demo: GPU or CPU, managed API or self-hosted, cost drivers and data residency. A cloud engineer's guide.` (152 chars) |
-| H1 | How to Choose Cloud Infrastructure for Generative AI Workloads (2026 Guide) |
+| H1 | How to Choose Cloud Infrastructure for Generative AI Workloads (2027 Guide) |
 | Slug | keep `/insights/blogs/building-scalable-ai-infrastructure-real-world-lessons`. No redirect needed |
 | Primary keyword | infrastructure for generative ai workloads |
 | Close variants | choosing infrastructure for generative ai workloads · generative ai infrastructure · gpu vs cpu for ai inference · cost of running generative ai in the cloud · scalable ai infrastructure · scalable machine learning infrastructure |

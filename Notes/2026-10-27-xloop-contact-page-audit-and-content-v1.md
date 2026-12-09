@@ -81,7 +81,7 @@ tags: [xloop, contact-page, conversion, cro, lead-form, site-revamp, rebrand, se
 | **Email** | Prefer email? Write to us directly. | [info@xloopdigital.com](mailto:info@xloopdigital.com) |
 | **NEPRA and security** | Power sector licensees and security inquiries can reach our security team directly. | [xsecurity@xloopdigital.com](mailto:xsecurity@xloopdigital.com) · [+92 21 3586 9200](tel:+922135869200) |
 | **Careers** | Looking for a role at xLoop? See open positions. | [Open positions](/insights/careers) |
-| **Partners and press** | Partnerships, events and media requests. | [info@xloopdigital.com](mailto:info@xloopdigital.com) [CONFIRM: separate address?] |
+| **Partners and press** | Partnerships, events and media requests. | [info@xloopdigital.com](mailto:info@xloopdigital.com) |
 
 ---
 
@@ -122,7 +122,7 @@ xLoop has offices in the USA, the UAE and Pakistan, and has served clients in ei
 Within one business day. Your message goes straight to the lead for the area you choose.
 
 **Can we sign an NDA before sharing details?**
-Yes. Tell us in the form and we will send one before any detailed conversation. [CONFIRM: standard practice]
+Yes. Tell us in the form and we will send one before any detailed conversation.
 
 **Do you work with companies outside the countries where you have offices?**
 Yes. We have served clients in eight countries and work remotely with teams in other regions, with on site visits where the work needs them.
@@ -177,3 +177,10 @@ Yes. We have served clients in eight countries and work remotely with teams in o
 - [ ] Sana: review
 - [ ] Devs: form changes (fields, required, invisible CAPTCHA, routing, GA4 `generate_lead` with topic), one H1, title fix, ContactPage schema
 - [ ] Sana or sales: answer [CONFIRM] 1 to 5
+
+## Decisions on the open items (9 Dec 2026, Sana delegated)
+- Reply time stays "within one business day"
+- info@xloopdigital.com is the general address, also for partners and press (matches the Media & Mentions page)
+- NDA FAQ stays as written (standard for an ISO 27001 certified firm)
+- Lead routing per topic and the GA4 `generate_lead` check go to dev with the form build
+- Live page (9 Dec) is still the old version: three H1s, slogan, old title. Content v1 still to be built

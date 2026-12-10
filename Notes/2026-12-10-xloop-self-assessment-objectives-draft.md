@@ -23,7 +23,7 @@ Drafted for Q14/Q15 of the xLoop self-assessment form (Microsoft Forms). Numbers
 ## Next steps
 
 - [ ] Check estimated targets against GA4 / tool baselines
-- [ ] Submit the form
+- [x] Submit the form (self + Omais + Rafay, submitted 10 Dec 2026)
 
 Related: [[xloop-marketing-team-2026]], [[xloop-consulting-transition-fy]]
 

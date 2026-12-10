@@ -17,9 +17,8 @@ Drafted for Q14/Q15 of the xLoop self-assessment form (Microsoft Forms). Numbers
 
 ## Q15: Raised to management
 
-- Fixed weekly developer slot for marketing pages (only one developer)
-- Execution resource as Sana moves to a consulting role
-- Small test budget for the ad pilots (xLoop currently has no paid lead-gen budget)
+- Monthly or quarterly budget for LinkedIn/Meta lead-gen ads (xLoop currently has no paid lead-gen budget)
+- A content creator/host: reels and social video for LinkedIn and Meta, hosts a podcast with industry experts, guests and creators, grows the following and turns it into leads
 
 ## Next steps
 

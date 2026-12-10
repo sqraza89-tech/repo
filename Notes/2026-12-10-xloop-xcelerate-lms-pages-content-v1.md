@@ -574,7 +574,9 @@ Last updated: [date]
 
 ### Next steps
 
-- [ ] Sana: send Nayab the 10 questions; strip or fill every [CONFIRM] before design
+- [x] Sana: send Nayab the 10 questions (sent 10 Dec)
+- [ ] Sana: send Ali the update + copy docx (message drafted 10 Dec, flags online cohort gap)
+- [ ] Strip or fill every [CONFIRM] once Nayab replies, then send to design
 - [ ] Sana: confirm with Ali the hub + 3 pages structure and the nav label under xCelerate
 - [ ] Nayab/devs: provide clean platform screenshots for design
 - [ ] Devs: add the LMS hub to the xCelerate menu, the xCelerate hub ("Our Training Programs" or a band), footer and `/llms.txt`

@@ -26,3 +26,8 @@ Drafted for Q14/Q15 of the xLoop self-assessment form (Microsoft Forms). Numbers
 - [ ] Submit the form
 
 Related: [[xloop-marketing-team-2026]], [[xloop-consulting-transition-fy]]
+
+## Team reviews (manager forms, 10 Dec 2026)
+
+- **Omais:** Q14 drafted: 12+ creatives/month incl. 4 videos (90% on time), 6 videos by Jun 2027 (Life at xLoop + xVision/xServe/HR App Pilot), Figma template library by end Feb 2027, product design course + 2 product projects, 1 campaign idea/month + lead 2 campaigns. Q15: positive, Geshidocon praised by sales
+- [ ] Rafay's form still to fill

@@ -29,5 +29,5 @@ Related: [[xloop-marketing-team-2026]], [[xloop-consulting-transition-fy]]
 
 ## Team reviews (manager forms, 10 Dec 2026)
 
-- **Omais:** Q14 drafted: 12+ creatives/month incl. 4 videos (90% on time), 6 videos by Jun 2027 (Life at xLoop + xVision/xServe/HR App Pilot), Figma template library by end Feb 2027, product design course + 2 product projects, 1 campaign idea/month + lead 2 campaigns. Q15: positive, Geshidocon praised by sales
+- **Omais (final per Sana):** 8+ creatives/month incl. 2 videos/reels; Figma template library by early Feb 2027; product design course + 2 product projects; concepts for lead-gen campaigns + lead 2 campaigns; launch xLoop YouTube channel by end Jan 2027, 2 videos/month (10+ by Jun 2027). Life at xLoop video already done. Q15: positive, Geshidocon praised by sales
 - [ ] Rafay's form still to fill

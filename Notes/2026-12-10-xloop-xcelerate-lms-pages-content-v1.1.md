@@ -146,7 +146,7 @@ Design: proof cards, same pattern as the xCelerate hub.
 |---|---|---|
 | Mari Energies (CSR program) | Mari Digital Skills, Training & Employment Program | A bilingual English and Urdu program portal for youth from interior Sindh, Waziristan and nearby areas, with online applications, eligibility screening and entrance test guidance. Cohort I: 44 graduates, including five women, after 20 weeks of training. All graduates placed into internships and employment |
 | PPL and Dawood Global Foundation (CSR program) | Digital Literacy Program for Youth in PPL Communities | Training in AI, data science and full stack engineering for young people from communities around PPL's operations. Graduates received certificates, and the top performers were recruited |
-| Bank Alfalah | Engineer upskilling, and Fusion training for IT Group staff | Full stack and mobile development training for the bank's engineers and technology staff, with courses, assignments and attendance tracked on the LMS |
+| Bank Alfalah | Engineer upskilling, and Fusion training for IT Group staff | 100 engineers upskilled in full stack and mobile development, plus Fusion training for the bank's IT Group staff, with courses, assignments and attendance tracked on the LMS |
 | xLoop commercial cohorts | AI and Agentic AI Development | Two cohorts trained in AI and agentic AI development |
 | xLoop and Emeritus | Internal training for xLoop teams | xLoop's own staff training, delivered with Emeritus on the same platform |
 
@@ -479,7 +479,7 @@ H2: Corporate Training on the xCelerate LMS
 
 | Client | Program | What we delivered |
 |---|---|---|
-| Bank Alfalah | Engineer upskilling | Full stack web and app development for the bank's engineers, ending in capstone projects, with courses, assignments and attendance on the LMS |
+| Bank Alfalah | Engineer upskilling | 100 engineers upskilled in full stack web and app development, ending in capstone projects, with courses, assignments and attendance on the LMS |
 | Bank Alfalah | Fusion training for IT Group staff | Training for the bank's IT Group, run on the LMS |
 | xLoop and Emeritus | Internal training for xLoop teams | xLoop trains its own people on the same platform, with Emeritus |
 
@@ -507,7 +507,7 @@ In 30 minutes, tell us which teams you want to train and what they should be abl
 
 CTA: Book a 30 Minute Program Review →
 
-Proof line above the button: Used by Bank Alfalah for engineer upskilling and IT Group training.
+Proof line above the button: 100 Bank Alfalah engineers upskilled on the xCelerate LMS.
 
 Form fields: Name · Work email · Company · Number of employees to train
 
@@ -538,7 +538,7 @@ Last updated: [date]
 - **Positioning:** "platform + the team that runs it" (platform only vs managed program)
 - **Mari named** (approved for training pages, CSR only). Not used as energy proof
 - **Not carried over from the Mari portal:** "guaranteed employment", "100% employment", "internationally certified trainers". We state the Cohort I result instead
-- **Bank Alfalah numbers left off these pages.** Nayab says "100 engineers upskilling"; the approved xCelerate copy says "three cohorts and more than 70 professionals". Rather than publish two different figures, the LMS pages name the programs without a headcount. Reconcile with Misbah if a number is wanted later
+- **Bank Alfalah = 100 engineers (Sana, 10 Dec: go with Nayab).** The approved xCelerate pages (v1.2) say "three cohorts and more than 70 professionals"; update those to match so the site carries one figure
 - **"Data ownership" not stated as a claim.** Nayab's answer was about content (custom or funder approved), so the page says that, plus hosting in Karachi
 - **Women and girls:** outreach is promised as a service (tender requirement), but no "dedicated cohorts for women and girls" claim, since none has run
 - **"eLearning"** instead of "e-learning" (brand rule: no hyphens in prose)
@@ -564,6 +564,7 @@ Last updated: [date]
 
 - [x] Sana: send Nayab the 10 questions (sent 10 Dec, answered same day)
 - [ ] Sana: send Ali the update + v1.1 docx
+- [ ] Devs: change the Bank Alfalah card on the xCelerate hub and corporate page from "more than 70 professionals" to 100 engineers
 - [ ] Design: use the screenshots from `Downloads/LMS.docx`, names blurred
 - [ ] Devs: add the LMS hub to the xCelerate menu, the xCelerate hub, footer and `/llms.txt`
 

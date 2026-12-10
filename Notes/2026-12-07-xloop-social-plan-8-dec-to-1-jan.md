@@ -49,7 +49,9 @@ Don't state question counts or minutes for either tool.
 | Fri 25 Dec | Quaid-e-Azam Day + Christmas | none | Greeting card | Mon 21 |
 | Tue 29 Dec | Planning 2027? Start with a score | Readiness tool | Single image | Wed 23 |
 | Fri 1 Jan | Happy New Year 2027 | none | Greeting card | Wed 23 |
-| Tue 5 Jan 2027 | 2027 AI resolutions you'll actually keep | Readiness tool | Carousel, 6 slides | Wed 30 Dec |
+| Mon 28 Dec | B9 teaser: what an AI security assessment covers | B9 blog | Single image | Wed 16 |
+| Wed 30 Dec | B17 teaser: red flags in an AI vendor | B17 blog | Carousel, 5 slides | Wed 16 |
+| Tue 5 Jan 2027 | 2027 AI resolutions you'll actually keep | Readiness tool | Carousel, 6 slides | Wed 16 Dec |
 
 Occasions I checked and left out: Human Rights Day (10 Dec), South Africa Day of Reconciliation (16 Dec, too thin for one post), Qatar National Day (18 Dec, Qatar is out of scope), and 16 Dec dates that are sensitive in Pakistan.
 
@@ -204,6 +206,56 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
 - **Hashtags:** #QuaidDay #MerryChristmas
 - **Design note:** keep it respectful. Quaid portrait style or national green with a subtle festive accent. No Santa clichés
 
+## Mon 28 Dec 2026: "So what do we actually get?" (B9 blog)
+
+- **Post only if B9 is live that morning;** if not, skip (no replacement)
+- **ICP:** ICP3 · **Format:** Single image 1080×1350
+- **On visual:**
+  - "So what do we actually get from an AI security assessment?"
+  - Scope · Steps · Deliverables
+  - Answered in full, no sales call needed
+- **Caption:**
+  > The question every CISO asks and every vendor answers with "it depends." We wrote down what it actually depends on.
+  >
+  > Link in the comments.
+- **First comment:** `/insights/blogs/ai-security-assessment-what-it-covers`
+- **Hashtags:** #AISecurity #CISO #LLMSecurity
+- **Check:** no timeline on the visual (the blog holds the only approved figure)
+
+## Wed 30 Dec 2026: Red flags in an AI vendor (B17 blog)
+
+- **Post only if B17 is live that morning;** if not, skip
+- **ICP:** ICP1 + ICP5 · **Format:** Carousel, 5 slides
+- **Slides:**
+  1. Red flags in an AI vendor 🚩 (a short list, from an AI vendor)
+  2. They agree to everything in the first meeting
+  3. They promise accuracy before seeing your data
+  4. Nobody can say who owns the model when the contract ends
+  5. The full 12 questions to ask before you sign
+- **Caption:**
+  > Yes, we see the irony of an AI company writing this. We'd still rather you ask us the hard questions.
+  >
+  > All 12 questions: link in the comments.
+- **First comment:** `/insights/blogs/how-to-choose-an-ai-development-partner`
+- **Hashtags:** #AI #VendorSelection #CTO
+
+## Tue 5 Jan 2027: 2027 AI resolutions you'll actually keep
+
+- **ICP:** ICP1 + ICP2 · **Format:** Carousel, 6 slides · Design due Wed 16 Dec (before Sana leave)
+- **Slides:**
+  1. 2027 AI resolutions you'll actually keep
+  2. Pick one use case. Not twelve.
+  3. Fix the data that use case needs. Just that data.
+  4. Find out which AI tools your team already uses (yes, those ones)
+  5. Test the chatbot before your customers do
+  6. Start with a score: free Data & AI Readiness Assessment
+- **Caption:**
+  > New year, same gym membership? These ones are smaller, and they stick.
+  >
+  > Your readiness score: link in the comments.
+- **First comment:** `xloopdigital.com/ai-readiness-assessment`
+- **Hashtags:** #AIStrategy #NewYear #AIReadiness
+
 ## Tue 29 Dec 2026: Planning 2027? Start with a score
 
 - **ICP:** ICP1 + ICP2 · **Format:** Single image 1080×1350
@@ -288,5 +340,6 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
 - [ ] Sana: send Omais the message above today
 - [ ] Sana: post Tue 8 at 10:00 with both tool links in the first comment
 - [ ] Fri 11: Claude drafts the Mari thank-you caption from the final numbers
-- [ ] Fri 18: decide the Mon 21 GPU post (B10 refreshed or not)
+- [x] Mon 21 GPU post runs: B10 goes live week of 14 Dec (Sana, 10 Dec)
+- [ ] Omais: designs for 28 Dec, 30 Dec and 5 Jan delivered before Sana leave (18 Dec)
 - [ ] Optional: confirm one extra fact for the 2026 wrapped carousel (e.g. NEPRA audits)

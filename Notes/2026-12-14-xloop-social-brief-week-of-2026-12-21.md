@@ -134,3 +134,9 @@ Design is due **before Sana's leave**: B9 image (Mon 28, due Wed 16, only if B9 
 - [ ] Sana: name who posts and adds first comments 18 Dec to 4 Jan (suggest Rafay)
 - [ ] Schedule Mon 21 to Fri 25 in LinkedIn by Thu 17
 - [ ] Omais: look-ahead designs (28 Dec, 29 Dec, 30 Dec, 1 Jan, 5 Jan) before Fri 18
+
+## Calls made on Mon 14 Dec 2026 (Sana can override)
+
+- **Rafay covers posting during Sana's leave** (18 Dec 2026 to 4 Jan 2027): posts at 10:00, adds the first-comment links, posts the poll results on Fri 18 using the 09:30 numbers, and checks Creatio ad spend weekly until the ads end on 24 Dec
+- **Year-in-review video:** "44 graduates placed into jobs and internships" (the approved claim), and "40 certifications", not "40+", unless the count is confirmed higher
+- Still to do: a leave handover pack for Rafay (every post with its date, copy and first comment), offered on 14 Dec

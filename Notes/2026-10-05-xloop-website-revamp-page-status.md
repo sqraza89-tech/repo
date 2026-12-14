@@ -130,3 +130,4 @@ Related: [[2026-10-05-xloop-legacy-system-modernization-page-content-v2]] · [[2
 - New page, not built: Mining (`/industries/mining` 404); open items resolved 10 Dec
 - Retire with 301 (no new content): Manufacturing → `/industries/mining` · Smart Cities → `/services/computer-vision` · Telco/ICT → `/services/data-analytics` · EdTech → `/xcelerate` (no `/industries` index exists)
 - Industries menu after the change: Banking & Finance, Energy & Utilities, Healthcare, Retail & eCommerce, Transport & Logistics, Mining
+- Press releases v1 (14 Dec 2026): Creatio partnership + NEPRA services launch, `Notes/2026-12-14-xloop-press-releases-creatio-and-nepra.docx`. Quotes (Nasir, Huzaifa, Farrukh) need sign-off before publishing

@@ -35,11 +35,11 @@ Don't state question counts or minutes for either tool.
 | **Tue 8 Dec** | **Planning AI Agents? Start with your foundations (diagnostics launch)** | Both tools | Single image | **Today (Mon 7)** |
 | Wed 9 Dec | Nobody reads a 40-page fund report | LLM page | Case carousel, 4 slides | In design (due today) |
 | Thu 10 Dec | COBOL is still running the money | Legacy page | Case carousel, 5 slides | In design (due Tue 8) |
-| ~~Fri 11 Dec~~ **Mon 14 Dec** | Poll: what's holding up your AI project? (moved; Sana out Fri 11; 3-day duration) | none | Poll | No design |
+| ~~Fri 11 Dec~~ **Tue 15 Dec** | Poll (no polls on Mondays, Sana 14 Dec): what's holding up your AI project? (moved; Sana out Fri 11; 3-day duration) | none | Poll | No design |
 | ~~Mon 14 Dec~~ **Thu 24 Dec** | Mari program thank-you (moved 14 Dec) | xCelerate / Mari page | Reuse Laiba B1 video | No design |
-| Tue 15 Dec | **Demo video: Data & AI Readiness tool** (script below) | Readiness tool | Video ≤40s (screen recording) | Omais, by Fri 11 |
+| ~~Tue 15~~ **Wed 16 Dec** | **Demo video: Data & AI Readiness tool** (script below) | Readiness tool | Video ≤40s (screen recording) | Omais, by Fri 11 |
 | ~~Tue 15 Dec~~ | Immunization card moved to Mon 21 fallback |
-| Wed 16 Dec | Your banking app passed QA. Did it pass a reverse engineer? | Banking page | Case card | Fri 11 |
+| ~~Wed 16~~ **Mon 14 Dec** | Your banking app passed QA. Did it pass a reverse engineer? | Banking page | Case card | Fri 11 |
 | Thu 17 Dec | **Demo video: AI Security tool** (script below) | AI Security tool | Video ≤40s (screen recording) | Omais, by Tue 15 |
 | ~~Thu 17 Dec~~ | "AI tools IT hasn't approved" image dropped (the video covers it) |
 | Fri 18 Dec | Poll results | Matching tool | Results card | Wed 16 (template), numbers Fri 09:30 |

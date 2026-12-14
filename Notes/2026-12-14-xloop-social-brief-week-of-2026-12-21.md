@@ -146,3 +146,15 @@ Design is due **before Sana's leave**: B9 image (Mon 28, due Wed 16, only if B9 
 - **B10 is NOT live** (checked 14 Dec). The live page is still the Dec 2025 version (5 Lessons, "Infinite Compute"), with no "Updated" date and none of the new sections. So: **Mon 21 = Creatio "address book" post**, **Tue 22 = immunization case card** (copy in [[2026-12-07-xloop-social-plan-8-dec-to-1-jan]], Tue 15 section). The GPU carousel moves to January, once B10 is live
 - **Fri 11 poll didn't run** (Sana was out). It posts **today, Mon 14**, with a **3-day** duration (closes Thu 17), so the Fri 18 results post still works
 - **Mari thank-you moves to Thu 24 Dec** (the open slot). It reuses the Laiba B1 video; the caption gets written once the final numbers are in
+
+## Reshuffle, Mon 14 Dec 2026 (Sana: no polls on Mondays)
+
+Sana: Mondays are low-energy, so no interaction asks. Monday posts are read-only value posts. Polls and engagement asks go Tue to Thu.
+
+| Day | Post |
+|---|---|
+| Mon 14 | Banking app security case card (if Omais has it ready). Otherwise no post today |
+| Tue 15 | Poll, **3 days** (closes Fri 18 ~10:00) |
+| Wed 16 | Readiness demo video (moved from Tue 15) |
+| Thu 17 | AI Security demo video (no change) |
+| Fri 18 | Poll results, posted at **12:00** (after the poll closes) by Rafay |

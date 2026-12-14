@@ -343,3 +343,15 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
 - [x] Mon 21 GPU post runs: B10 goes live week of 14 Dec (Sana, 10 Dec)
 - [ ] Omais: designs for 28 Dec, 30 Dec and 5 Jan delivered before Sana leave (18 Dec)
 - [ ] Optional: confirm one extra fact for the 2026 wrapped carousel (e.g. NEPRA audits)
+
+## COBOL carousel: design review (Mon 14 Dec 2026)
+
+Omais's 5-slide version (PDF from design, 14 Dec) didn't post on Thu 10. Sana thinks Sarosh won't like it. Problems: retro beige PC and server-rack renders make xLoop look dated, generic glossy 3D icons (code window, cloud) could belong to any vendor, no architecture or technical depth, a generic end line ("From legacy to future-ready"), and a passive "Link in comments" CTA. The copy is fine and stays.
+
+**Redesign brief (4 slides, dark theme, real code instead of stock props):**
+1. Hook: keep "If it isn't broken, don't touch it." / "That's why COBOL still runs inside many financial institutions." Visual: real COBOL lines on a dark screen, tight crop, xLoop blue glow
+2. Client + problem: keep the copy. Visual: a minimal labeled "legacy stack" (on-premise · RPG · COBOL) instead of the server render
+3. What we did, as one flow diagram: RPG + COBOL → AI-assisted conversion → Java → Private cloud · "with minimal impact on operations" (merges old slides 3 and 4)
+4. CTA: "Modernize it without switching it off." · Legacy System Modernization · button "Book a 2-Week Legacy Discovery" (the page's own CTA) · logo
+
+**New date:** first week of January (Omais's queue is full until Sana's leave)

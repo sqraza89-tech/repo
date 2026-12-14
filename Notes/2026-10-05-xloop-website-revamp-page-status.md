@@ -132,3 +132,4 @@ Related: [[2026-10-05-xloop-legacy-system-modernization-page-content-v2]] · [[2
 - Industries menu after the change: Banking & Finance, Energy & Utilities, Healthcare, Retail & eCommerce, Transport & Logistics, Mining
 - Press releases v1 (14 Dec 2026): Creatio partnership + NEPRA services launch, `Notes/2026-12-14-xloop-press-releases-creatio-and-nepra.docx`. Quotes (Nasir, Huzaifa, Farrukh) need sign-off before publishing
 - 14 Dec 2026: `/xsecurity` hub now live (was 404 on 10 Dec). `/xtend` still 404. Dev: `/xlab` redirects to `/xlab/design-studio`, so the Chat Genie/App Pilot/xCrowdIQ 301s land on Design Studio; asked for /xlab to show the hub
+- 14 Dec 2026: Creatio wording changed to "a Creatio Systems Integrator" (Huzaifa). Live on Banking & Finance (section + FAQ + FAQ schema) and /services/creatio-implementation ("Why Banks Work With xLoop on Creatio") still say "a Creatio partner"; sent to dev

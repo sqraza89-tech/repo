@@ -20,16 +20,16 @@ Related: [[2026-11-27-xloop-creatio-implementation-page-content-v1]] · [[nepra-
 | Date | Publish day (format: 15 December 2026) |
 | Slug | `/insights/media-and-mentions/xloop-partners-with-creatio` |
 | Title tag | `xLoop Partners With Creatio to Bring AI CRM to Banks \| xLoop` (58 chars) |
-| Meta description | `xLoop Digital is now a Creatio implementation partner in Pakistan, helping banks and insurers set up Creatio CRM with AI agents and human approval.` (147 chars) |
+| Meta description | `xLoop Digital is now a Creatio Systems Integrator in Pakistan, helping banks and insurers set up Creatio CRM with AI agents and human approval.` (143 chars) |
 | Listing card headline | xLoop Partners With Creatio to Bring AI Powered CRM to Banks and Insurers in Pakistan |
 
 # xLoop Partners With Creatio to Bring AI Powered CRM to Banks and Insurers in Pakistan
 
-**xLoop Digital is now a Creatio implementation partner, helping banks and insurers in Pakistan set up Creatio CRM, connect it to their core systems, and add AI agents that handle routine work while their teams approve the decisions.**
+**xLoop Digital is now a Creatio Systems Integrator, helping banks and insurers in Pakistan set up Creatio CRM, connect it to their core systems, and add AI agents that handle routine work while their teams approve the decisions.**
 
 **KARACHI, Pakistan.** xLoop Digital, a data, AI and cybersecurity company, has partnered with Creatio, the AI native CRM and workflow platform used by banks and insurers worldwide. The partnership brings Creatio implementation, data migration, integration and AI agent setup to financial institutions in Pakistan, with banking first, followed by insurance.
 
-Banks and insurers in Pakistan often hold the same customer in several systems: core banking, cards, the contact center and spreadsheets. As a Creatio partner, xLoop brings sales, service, branch and lending teams onto one CRM with a single view of each customer.
+Banks and insurers in Pakistan often hold the same customer in several systems: core banking, cards, the contact center and spreadsheets. As a Creatio Systems Integrator, xLoop brings sales, service, branch and lending teams onto one CRM with a single view of each customer.
 
 ### What the partnership covers
 
@@ -109,7 +109,7 @@ xLoop Digital is a data, AI and cybersecurity company founded in 2022, with a te
 
 ## Internal notes (not for design)
 
-- **Facts used, all already approved:** Creatio wording from the Creatio implementation page (1 Dec): "a Creatio implementation partner" (never "the"), no tier, no "six AI agents", no delivered Creatio project claimed. NEPRA facts from approved claim A6 and the live `/services/nepra` page (Regulations 4 to 11 only, 72 hours, quarterly). Wind audit = A5, anonymous, as used on the Energy & Utilities page. Boilerplate: confirmed facts Sep 2026 (90 people, 2022, eight countries); offices from A1 without Doha (Qatar out of scope); partners A2 plus Creatio (logo approved 1 Dec)
+- **Facts used, all already approved:** Creatio wording from the Creatio implementation page (1 Dec): "a Creatio Systems Integrator" (Huzaifa, 14 Dec 2026; never "the", never "implementation partner"), no tier, no "six AI agents", no delivered Creatio project claimed. NEPRA facts from approved claim A6 and the live `/services/nepra` page (Regulations 4 to 11 only, 72 hours, quarterly). Wind audit = A5, anonymous, as used on the Energy & Utilities page. Boilerplate: confirmed facts Sep 2026 (90 people, 2022, eight countries); offices from A1 without Doha (Qatar out of scope); partners A2 plus Creatio (logo approved 1 Dec)
 - **No dates of signing or launch** in the copy (not on record). Each article is dated its publish day
 - **No Huzaifa phone number** in the Creatio release (his consent covers posts and visuals with the number but not paired with his name). Booking goes to the Creatio page form
 - **Quotes are drafts** in each person's voice; publish only after each person approves their own quote

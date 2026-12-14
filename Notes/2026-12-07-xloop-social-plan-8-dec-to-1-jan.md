@@ -171,21 +171,21 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
   - Your CRM is a very expensive address book.
   - Make it do the work.
   - AI agents for onboarding, lending and retention · AI chatbots for customer service, around the clock · connected to core banking and your call center
-  - xLoop is a Creatio partner in Pakistan
+  - xLoop is a Creatio Systems Integrator in Pakistan
 - **Caption:**
   > If your team still copies data from the CRM into a spreadsheet, the CRM isn't the problem. The setup is.
   >
   > What a Creatio implementation with xLoop includes: link in the comments.
 - **First comment:** `/services/creatio-implementation`
 - **Hashtags:** #Creatio #CRM #BankingTechnology #Insurance
-- **Rule check:** "a Creatio partner", no tier, no delivered Creatio project claimed. Agent names match the approved announcement
+- **Rule check:** "a Creatio Systems Integrator" (Huzaifa, 14 Dec 2026), no tier, no delivered Creatio project claimed. Agent names match the approved announcement
 
 ## Wed 23 Dec 2026: xLoop 2026, wrapped
 
 - **ICP:** all (brand + recruiting halo) · **Format:** Carousel, 6 slides, "year in review" style in xLoop colors (no Spotify branding)
 - **Slides:**
   1. xLoop 2026, wrapped 🎁
-  2. **New partner:** xLoop is now a Creatio partner
+  2. **New partner:** xLoop is now a Creatio Systems Integrator
   3. **New home:** a rebuilt website + two free diagnostics
   4. **44 graduates** of our Mari digital skills program, every one placed into an internship or a job
   5. **90 people.** 8 countries served.

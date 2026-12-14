@@ -137,7 +137,7 @@ We implement Creatio in six steps, from a first look at how your teams work toda
 
 **H2:** Why Banks Work With xLoop on Creatio
 
-xLoop is a Creatio partner with a delivery team in Pakistan and a track record in banking data, integration and security. We have already done the hard parts of a CRM rollout for financial services clients: moving data, connecting to old core systems and passing security review.
+xLoop is a Creatio Systems Integrator with a delivery team in Pakistan and a track record in banking data, integration and security. We have already done the hard parts of a CRM rollout for financial services clients: moving data, connecting to old core systems and passing security review.
 
 - **A local team.** Our engineers work in your time zone and can be on site in Karachi, Lahore and Islamabad [CONFIRM cities]
 - **Banking integration experience.** We have connected platforms to banks for approval, disbursement and repayment, and modernized legacy financial systems without disrupting operations
@@ -225,7 +225,7 @@ In 30 minutes we'll look at how your teams work today, which systems Creatio wou
 
 **Claims kept out:**
 - No delivered Creatio project (none yet). Proof is xLoop's banking delivery, written as capability, never as Creatio work
-- No partner tier, "certified" or "official partner". "A Creatio partner" only
+- No partner tier, "certified" or "official partner". "A Creatio Systems Integrator" only (Huzaifa, 14 Dec 2026)
 - No speed or percentage claims about Creatio. The only number is the sourced SBP stat
 - **Loan Servicing / Loan Processing agent left out** until Creatio confirms the name. Five agents listed instead of six; add the sixth and say "six" once confirmed
 - Not used: xVision 1,200 branches (POC, keep out of new formal content), the asset manager reconciliation agent (HBL AM case in doubt), the investment assistant

@@ -182,3 +182,4 @@ Related: [[2026-11-25-xloop-linkedin-restart-plan-and-site-status]]
 - 2 Dec: Creatio_92pct PAUSED (confirmed). OneView + AIAgents carry the ad set. Next check ~Fri 4 Dec
 - 7 Dec check: ad set 13K reach, ~USD 100 spent (on pace to USD 200 by 16 Dec), cost per 1k reached up to USD 7.92 (from 5.76). AIAgents 9K reach, CTR 0.76% · OneView 7K, 0.4%. No changes. +USD 80 to 24 Dec must be decided by Nasir before 16 Dec
 - 7 Dec: Nasir will NOT approve the extra USD 80. USD 200 is final; Creatio ends 16 Dec as set. Closed.
+- 14 Dec check: 15K reach, ~USD 170 of 200, ends 16 Dec. AIAgents 13K reach, CTR 0.65% · OneView 7.7K, 0.34%. Cost per 1k reached up to USD 11.28 (saturating). No changes. Lesson for next time: capability-led image (AI Agents) beat the CRM-concept and stat images ~2x on CTR

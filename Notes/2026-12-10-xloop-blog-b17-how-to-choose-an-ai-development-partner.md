@@ -5,7 +5,7 @@ brand: xLoop
 icp: ICP1 · AI Transformation Sponsor · ICP5 · Product & Platform Builder
 stage: BOFU
 status: draft for review (Daniyal Abbasi)
-calendar: Q2 calendar v4 · Clusters & Blogs · B17 · publish Wed 30 Dec 2026
+calendar: Q2 calendar v4 · Clusters & Blogs · B17 · publish this week (week of Mon 14 Dec 2026, Sana)
 ---
 
 # B17: How to Choose an AI Development Partner: 12 Questions to Ask Before You Sign
@@ -31,7 +31,7 @@ Related: [[2026-12-10-xloop-blog-briefs-b13-b12-b9]] · [[2026-10-16-xloop-appli
 
 ## The post
 
-*By Daniyal Abbasi, Chief Operating Officer, xLoop Digital · Published 30 December 2026 · Last updated 30 December 2026*
+*By Daniyal Abbasi, Chief Operating Officer, xLoop Digital · Published [go-live date] · Last updated [go-live date]*
 
 # How to Choose an AI Development Partner: 12 Questions to Ask Before You Sign
 

@@ -41,3 +41,7 @@ All December content goes to dev by Wed 16 Dec 2026 so it can be built and sched
 - [ ] Reviewers check drafts: Daniyal (B12, B17), Humza (B12 security, B9), Farrukh (B9, B17), Irfan (B14)
 - [ ] Send the four docx files to dev by Wed 16 Dec 2026
 - [ ] LinkedIn posts for 14 Dec to 4 Jan, to the team by Wed 16 Dec 2026
+
+## Change 14 Dec 2026
+- B17 goes live this week (Sana)
+- New B18 "AI Trends for 2027" takes Wed 30 Dec 2026: [[2026-12-14-xloop-blog-b18-ai-trends-2027]]

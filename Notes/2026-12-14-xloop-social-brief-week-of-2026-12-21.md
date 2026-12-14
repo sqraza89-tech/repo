@@ -140,3 +140,9 @@ Design is due **before Sana's leave**: B9 image (Mon 28, due Wed 16, only if B9 
 - **Rafay covers posting during Sana's leave** (18 Dec 2026 to 4 Jan 2027): posts at 10:00, adds the first-comment links, posts the poll results on Fri 18 using the 09:30 numbers, and checks Creatio ad spend weekly until the ads end on 24 Dec
 - **Year-in-review video:** "44 graduates placed into jobs and internships" (the approved claim), and "40 certifications", not "40+", unless the count is confirmed higher
 - Still to do: a leave handover pack for Rafay (every post with its date, copy and first comment), offered on 14 Dec
+
+## Update Mon 14 Dec 2026 (B10 check + missed Friday)
+
+- **B10 is NOT live** (checked 14 Dec). The live page is still the Dec 2025 version (5 Lessons, "Infinite Compute"), with no "Updated" date and none of the new sections. So: **Mon 21 = Creatio "address book" post**, **Tue 22 = immunization case card** (copy in [[2026-12-07-xloop-social-plan-8-dec-to-1-jan]], Tue 15 section). The GPU carousel moves to January, once B10 is live
+- **Fri 11 poll didn't run** (Sana was out). It posts **today, Mon 14**, with a **3-day** duration (closes Thu 17), so the Fri 18 results post still works
+- **Mari thank-you moves to Thu 24 Dec** (the open slot). It reuses the Laiba B1 video; the caption gets written once the final numbers are in

@@ -50,8 +50,9 @@ Don't state question counts or minutes for either tool.
 | Tue 29 Dec | Planning 2027? Start with a score | Readiness tool | Single image | Wed 23 |
 | Fri 1 Jan | Happy New Year 2027 | none | Greeting card | Wed 23 |
 | Mon 28 Dec | B9 teaser: what an AI security assessment covers | B9 blog | Single image | Wed 16 |
-| Wed 30 Dec | B17 teaser: red flags in an AI vendor | B17 blog | Carousel, 5 slides | Wed 16 |
+| Wed 30 Dec | 2027 AI trends, minus the hype (B18 blog) | B18 blog | Carousel, 7 slides | Wed 16 |
 | Tue 5 Jan 2027 | 2027 AI resolutions you'll actually keep | Readiness tool | Carousel, 6 slides | Wed 16 Dec |
+| Thu 7 Jan 2027 | Red flags in an AI vendor (B17, live since mid Dec) | B17 blog | Carousel, 5 slides | Wed 16 Dec |
 
 Occasions I checked and left out: Human Rights Day (10 Dec), South Africa Day of Reconciliation (16 Dec, too thin for one post), Qatar National Day (18 Dec, Qatar is out of scope), and 16 Dec dates that are sensitive in Pakistan.
 
@@ -222,9 +223,29 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
 - **Hashtags:** #AISecurity #CISO #LLMSecurity
 - **Check:** no timeline on the visual (the blog holds the only approved figure)
 
-## Wed 30 Dec 2026: Red flags in an AI vendor (B17 blog)
+## Wed 30 Dec 2026: 2027 AI trends, minus the hype (B18 blog)
 
-- **Post only if B17 is live that morning;** if not, skip
+- **Post only if B18 is live that morning;** if not, skip
+- **ICP:** ICP1 + ICP2 + ICP3 · **Format:** Carousel, 7 slides
+- **Slides:**
+  1. 2027 AI trends, minus the hype
+  2. AI agents get a manager (owners, limits, approvals)
+  3. AI rules get dates (State Bank of Pakistan, EU AI Act)
+  4. AI security reaches the board
+  5. Everyone finally agrees what "revenue" means
+  6. AI bills get itemized
+  7. Old systems, new speed. Start 2027 with a score
+- **Caption:**
+  > Six things that will actually change in 2027. No robots taking over, we checked.
+  >
+  > The full list, with a first step for each: link in the comments.
+- **First comment:** `/insights/blogs/ai-trends-2027`
+- **Hashtags:** #AI #AITrends #2027
+- **Check:** no statistics on the slides (the blog holds the sourced ones)
+
+## Thu 7 Jan 2027: Red flags in an AI vendor (B17 blog)
+
+- **Moved from Wed 30 Dec (14 Dec 2026):** B17 went live mid December, so this runs as an evergreen post
 - **ICP:** ICP1 + ICP5 · **Format:** Carousel, 5 slides
 - **Slides:**
   1. Red flags in an AI vendor 🚩 (a short list, from an AI vendor)
@@ -341,7 +362,7 @@ Slides as in the 3 Dec plan (4 leaks: idle GPUs, biggest model for everything, n
 - [ ] Sana: post Tue 8 at 10:00 with both tool links in the first comment
 - [ ] Fri 11: Claude drafts the Mari thank-you caption from the final numbers
 - [x] Mon 21 GPU post runs: B10 goes live week of 14 Dec (Sana, 10 Dec)
-- [ ] Omais: designs for 28 Dec, 30 Dec and 5 Jan delivered before Sana leave (18 Dec)
+- [ ] Omais: designs for 28 Dec, 30 Dec, 5 Jan and 7 Jan delivered before Sana leave (18 Dec)
 - [ ] Optional: confirm one extra fact for the 2026 wrapped carousel (e.g. NEPRA audits)
 
 ## COBOL carousel: design review (Mon 14 Dec 2026)

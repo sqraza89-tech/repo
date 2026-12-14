@@ -218,6 +218,8 @@ Long enough to understand the process, data and systems involved. For legacy mod
 
 ## Internal notes (not for design)
 
+- Expanded 14 Dec 2026 (Sana felt it was short): added build vs partner, engagement pricing models (no prices), partner scorecard table, "Listen for" lines, one FAQ. About 2,200 words
+
 - Proof used: A10 (immunization platform), A11 (10,000+ users, 99.9%), A4 (individual Lead Auditors, worded as individuals), A22 (AI coding assistants reviewed; tool names Cursor and Claude left out on purpose), A23 (two week legacy discovery). No testimonials (verbatim text not in the brain file)
 - "Separate from the build team" for security: xSecurity is its own business line (A3); Farrukh to confirm the wording
 - Links to B9 (publishes Mon 28 Dec, before this one)

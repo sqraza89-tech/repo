@@ -101,7 +101,7 @@ Power sector companies can book a NEPRA scoping call on (021) 35869200 or at xse
 ## Boilerplate (end of both articles)
 
 **About xLoop Digital**
-xLoop Digital is a data, AI and cybersecurity company founded in 2022, with a team of 90 people and clients in eight countries. Its business lines are xTend, xLab, xSecurity and xCelerate. xLoop has offices in Karachi, San Mateo and Dubai, and is a technology partner of AWS, Microsoft, Snowflake, Databricks, Salesforce and Creatio.
+xLoop Digital is a data, AI and cybersecurity company founded in 2022, with a team of 90 people and clients in eight countries. Its business lines are xTend, [xLab](/xlab), [xSecurity](/xsecurity) and [xCelerate](/xcelerate). xLoop has offices in Karachi, San Mateo and Dubai, and is a technology partner of AWS, Microsoft, Snowflake, Databricks, Salesforce and Creatio.
 
 **Media requests:** info@xloopdigital.com
 
@@ -113,6 +113,7 @@ xLoop Digital is a data, AI and cybersecurity company founded in 2022, with a te
 - **No dates of signing or launch** in the copy (not on record). Each article is dated its publish day
 - **No Huzaifa phone number** in the Creatio release (his consent covers posts and visuals with the number but not paired with his name). Booking goes to the Creatio page form
 - **Quotes are drafts** in each person's voice; publish only after each person approves their own quote
+- **Boilerplate links (14 Dec 2026):** xLab, xSecurity and xCelerate link to their hubs; xTend stays plain text (no hub page, `/xtend` is 404). Note: `/xlab` currently redirects to `/xlab/design-studio`
 - **Schema:** NewsArticle, `datePublished` = publish day, `author` = xLoop Digital (Organization), `about` = Creatio / NEPRA. One H1
 - **Farrukh as NEPRA spokesperson:** he heads AI Security; if Nasir would rather speak for NEPRA, swap the attribution, quote unchanged
 

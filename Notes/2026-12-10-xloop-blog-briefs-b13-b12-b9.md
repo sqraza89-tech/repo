@@ -45,3 +45,4 @@ All December content goes to dev by Wed 16 Dec 2026 so it can be built and sched
 ## Change 14 Dec 2026
 - B17 goes live this week (Sana)
 - New B18 "AI Trends for 2027" takes Wed 30 Dec 2026: [[2026-12-14-xloop-blog-b18-ai-trends-2027]]
+- No blog Mon 4 Jan 2027 (Sana back, low traffic). B11 ISO 42001 targets Mon 11 Jan 2027, then B13

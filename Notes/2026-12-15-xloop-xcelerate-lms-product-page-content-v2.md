@@ -13,7 +13,7 @@ One product page inside xCelerate that presents the xCelerate LMS as xLoop's onl
 | URL | `/xcelerate/learning-management-system` |
 | Nav label | xCelerate LMS (under xCelerate) |
 | Title tag | LMS and Online Training Platform \| xCelerate by xLoop |
-| Meta description | Deliver training online with the xCelerate LMS: applications, online courses, assessments, certificates and live dashboards on one platform, with a team to run the program. |
+| Meta description | The xCelerate LMS runs training programs from application to certificate: online courses, assessments and live dashboards, used by 4,000+ learners, with a team to run the program. |
 | H1 | LMS and Online Training Platform |
 | Breadcrumb | Home › xCelerate › xCelerate LMS |
 | Schema | SoftwareApplication (applicationCategory: EducationalApplication) · Service · FAQPage · BreadcrumbList |
@@ -22,7 +22,7 @@ One product page inside xCelerate that presents the xCelerate LMS as xLoop's onl
 
 - Same inner page layout as the other xCelerate pages: eyebrow and H1 hero, plain answer block, challenges as tabs with a CTA each, a timeline, cards, an FAQ accordion and a CTA band
 - Eyebrow: xCelerate LMS. Lockup in the hero: xCelerate by xLoop
-- Hero visual: the course page screenshot from the LMS brief inside a laptop frame, with a phone frame beside it, to say "learn from anywhere"
+- Hero visual: the course page screenshot from the LMS brief inside a laptop frame
 - Section 5 uses the admin workflow diagram from the LMS brief, redrawn in brand colors
 - Section 7 (CSR) uses a real photo from the Mari Energies Cohort I graduation. No stock images anywhere on the page
 - Blur learner and instructor names and photos in every screenshot
@@ -34,11 +34,11 @@ Eyebrow: xCelerate LMS
 
 H1: LMS and Online Training Platform
 
-Subhead: Good training shouldn't depend on who lives near a training center. The xCelerate LMS lets you run programs online, from the first application to the final certificate, so learners can join from any city or district. Our training team can design and run the whole program on it for you.
+Subhead: The xCelerate LMS is the platform behind every xCelerate program. More than 4,000 learners have used it to apply, take courses, submit work and track their progress, in programs for Bank Alfalah, PPL and Mari Energies. Courses run online, in class or both, and our training team can design and run the whole program on it for you.
 
 Primary CTA: Book a 30 Minute Program Review →
 
-Small line under the CTA: Tell us who you want to train. We'll tell you how we would run it online.
+Small line under the CTA: Tell us who you want to train. We'll tell you how we would run it.
 
 Trust line (text): 4,000+ registered users · Programs for Bank Alfalah, PPL and Mari Energies
 
@@ -58,7 +58,6 @@ Design: tabs. Each tab has the problem, what the LMS does, and a CTA.
 
 | Tab | The problem | What the LMS does | CTA |
 |---|---|---|---|
-| Reach | Training only reaches people who can travel to a center in a big city | Learners apply, study and submit work online, in English or Urdu, from wherever they live | Plan an online program → |
 | Applications | Thousands of applications arrive by form, email and paper, and shortlisting takes weeks | Takes applications online, screens them against your criteria (education, experience, area of residence) and records a status for every applicant | See how intake works → |
 | Completion | Learners drop out quietly and nobody notices until the program ends | Tracks every learner's progress, assignments and quiz results, so instructors can follow up early | Reduce dropouts → |
 | Content | Course material sits in shared drives and every instructor teaches it differently | Holds programs, courses and modules in one structure, with lectures, notes, downloads, assignments and quizzes, using your own content or content your funder approves | Structure your courses → |
@@ -66,9 +65,9 @@ Design: tabs. Each tab has the problem, what the LMS does, and a CTA.
 
 ## 4. How it works
 
-H2: How an Online Program Runs on the xCelerate LMS
+H2: How a Program Runs on the xCelerate LMS
 
-A program on the xCelerate LMS moves through six stages, and every stage happens online.
+A program on the xCelerate LMS moves through six stages, from the first application to the certificate.
 
 Design: horizontal timeline, six steps.
 
@@ -81,7 +80,7 @@ Design: horizontal timeline, six steps.
 | 5. Assess | Learners submit assignments and take quizzes online. Instructors grade the work and give feedback |
 | 6. Certify and track | Learners who complete the program receive a certificate of completion. Live dashboards show progress and results throughout |
 
-The same platform also runs on site classes, with attendance recorded for each session, so a program can be fully online or combine both.
+Courses can run fully online, in class, or both. For classes on site, instructors record attendance for each session on the same platform.
 
 ## 5. Built for every role
 
@@ -107,7 +106,7 @@ We run the LMS for three kinds of organizations. Each one needs something differ
 
 Design: three cards with an anchor each (`#government`, `#csr`, `#corporate`). The CSR card links to section 7.
 
-**Government and donor funded skills programs.** You need to reach learners across districts, show who completed and who found work, and report to a project management unit. We deliver the full program online: curriculum and courses in AI and digital skills, outreach and enrollment campaigns that reach women and underserved districts, online assessment and certification, employment and freelancing support, live dashboards, and periodic operational, financial, performance and impact reports.
+**Government and donor funded skills programs.** You need to reach learners across districts, show who completed and who found work, and report to a project management unit. We deliver the full program: curriculum and courses in AI and digital skills, outreach and enrollment campaigns that reach women and underserved districts, online assessment and certification, employment and freelancing support, live dashboards, and periodic operational, financial, performance and impact reports.
 CTA: Plan a skills program →
 
 **CSR programs.** You want your budget to change lives in the communities around your operations, and to show your board that it did. We select learners on merit, train them online or on site, and support them into work, with a program portal under your brand. See what that looks like below.
@@ -128,7 +127,7 @@ The Mari Energies Digital Skills, Training & Employment Program was built for yo
 
 They applied online, in Urdu or English. Those selected trained with us for 20 weeks in AI, agentic development and full stack development, with boarding and lodging support. Every graduate of Cohort I moved into an internship or a job.
 
-That is the change a CSR program is meant to make: a first job in technology, a skill that keeps paying back, and a family and a community that see what their young people can do. With the xCelerate LMS, the next program can reach further, because learners no longer need to leave home to start.
+That is the change a CSR program is meant to make: a first job in technology, a skill that keeps paying back, and a family and a community that see what their young people can do. The xCelerate LMS carried that journey from the first application to the final placement.
 
 Facts beside the text:
 - 44 graduates in Cohort I, including five women
@@ -208,7 +207,7 @@ Last updated: [date]
 |---|---|---|
 | 1 | Add the LMS as a product under xCelerate; current xCelerate pages stay as they are | One new page at `/xcelerate/learning-management-system`, nav label "xCelerate LMS" |
 | 2 | One page only, not a hub plus three pages | The three buyer pages are now cards in section 6, with anchors |
-| 3 | Show we can deliver training online through the LMS (so far all on site, expanding to virtual) | H1, hero, Reach tab, "every stage happens online" timeline, first FAQ. Written as what the platform does now, never as online programs already delivered. No "live" or "virtual classroom" wording, since live classes don't exist yet |
+| 3 | Show we can deliver training online through the LMS (so far all on site, expanding to virtual) | H1, hero line "Courses run online, in class or both", timeline note, first FAQ. Sana (15 Dec) rejected centering the page on access ("Good training shouldn't depend on who lives near a training center"): keep it on the learning and what we've delivered, with online as one capability, not the concept. Written as what the platform does now, never as online programs already delivered. No "live" or "virtual classroom" wording, since live classes don't exist yet |
 | 4 | Don't mention certification from Emeritus and MOYO (Nayab); remove them as training partners (Sana) | All Emeritus and MOYO mentions removed, including the trust line, certificate step, FAQs and the internal training card. Certificates are now "certificate of completion" |
 | 5 | CSR needs a human element: the change that actually makes an impact | New section 7 "What a CSR Program Can Change", built on the Mari Cohort I story with a real graduation photo |
 

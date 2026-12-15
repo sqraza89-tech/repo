@@ -17,9 +17,9 @@ tags: [xloop, creatio, banking, industry-page, site-revamp, crm]
 
 **H2:** CRM and AI Agents for Banks, With Creatio
 
-xLoop is a Creatio Systems Integrator in Pakistan. We implement Creatio, the AI native CRM used by banks and insurers worldwide, so your sales, service, branch and lending teams work from one view of every customer.
+xLoop is a Creatio Systems Integrator in Pakistan. We set up Creatio, the AI native CRM used by banks and insurers worldwide, and integrate it with your existing systems, so your sales, service, branch and lending teams work from one view of every customer.
 
-*Design: a full width band with a light background, the xLoop × Creatio logo lockup on the left [CONFIRM logo use], copy and bullets on the right, one button.*
+*Design: a full width band with a light background, the xLoop × Creatio logo lockup on the left, copy and bullets on the right, one button.*
 
 - **One view of every customer.** Sales, service and branch teams on one platform, fed from your existing systems
 - **Lending in one workflow.** From application and verification to approval, servicing and collections
@@ -78,4 +78,5 @@ Yes. xLoop is a Creatio Systems Integrator in Pakistan. We set up Creatio for yo
 
 - [ ] Sana: review
 - [ ] Devs: add section A, row B, row C and FAQ D this week
+- 15 Dec 2026: intro line changed from "We implement Creatio" to "We set up Creatio … and integrate it with your existing systems" (Systems Integrator, Huzaifa); logo CONFIRM removed (approved 1 Dec). Design file: `2026-12-15-xloop-banking-finance-creatio-section-v1.1.docx`
 - [ ] When the Creatio page is live: switch the button and the Solutions row link to `/services/creatio-implementation`

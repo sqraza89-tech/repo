@@ -40,7 +40,7 @@ Primary CTA: Book a 30 Minute Program Review →
 
 Small line under the CTA: Tell us who you want to train. We'll tell you how we would run it.
 
-Trust line (text): 4,000+ registered users · Programs for Bank Alfalah, PPL and Mari Energies
+Trust line (text): 4,000+ registered users · Programs for Bank Alfalah, PPL and Mari Energies · International partners: Emeritus and MOYO
 
 ## 2. Answer block
 
@@ -140,7 +140,7 @@ CTA: Plan a CSR program that changes lives →
 
 H2: Programs Run on the xCelerate LMS
 
-Six programs run on the xCelerate LMS, for corporate, CSR and commercial cohorts.
+Six programs run on the xCelerate LMS, for corporate, CSR and commercial cohorts. Our international partners are Emeritus and MOYO.
 
 Design: proof cards, same pattern as the xCelerate hub.
 
@@ -208,7 +208,7 @@ Last updated: [date]
 | 1 | Add the LMS as a product under xCelerate; current xCelerate pages stay as they are | One new page at `/xcelerate/learning-management-system`, nav label "xCelerate LMS" |
 | 2 | One page only, not a hub plus three pages | The three buyer pages are now cards in section 6, with anchors |
 | 3 | Show we can deliver training online through the LMS (so far all on site, expanding to virtual) | H1, hero line "Courses run online, in class or both", timeline note, first FAQ. Sana (15 Dec) rejected centering the page on access ("Good training shouldn't depend on who lives near a training center"): keep it on the learning and what we've delivered, with online as one capability, not the concept. Written as what the platform does now, never as online programs already delivered. No "live" or "virtual classroom" wording, since live classes don't exist yet |
-| 4 | Don't mention certification from Emeritus and MOYO (Nayab); remove them as training partners (Sana) | All Emeritus and MOYO mentions removed, including the trust line, certificate step, FAQs and the internal training card. Certificates are now "certificate of completion" |
+| 4 | Don't mention certification from Emeritus and MOYO (Nayab); remove them as training partners (Sana) | All Emeritus and MOYO mentions removed, including the trust line, certificate step, FAQs and the internal training card. Certificates are now "certificate of completion". Update (Nayab, 15 Dec): name Emeritus and MOYO as "international partners" only, never as certifying anyone. Added to the hero trust line and the proof intro |
 | 5 | CSR needs a human element: the change that actually makes an impact | New section 7 "What a CSR Program Can Change", built on the Mari Cohort I story with a real graduation photo |
 
 ### Decisions made in this draft
